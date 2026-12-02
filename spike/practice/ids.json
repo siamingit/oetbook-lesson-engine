@@ -154,6 +154,10 @@
   "medicine-04-referral-letter": [
    987000,
    987999
+  ],
+  "nursing-01-nurses-language": [
+   989000,
+   989999
   ]
  },
  "ids": [
@@ -10095,6 +10099,363 @@
    "point": "declines",
    "slot": "item",
    "issued": "2026-11-18"
+  },
+  {
+   "id": "oa-speaking-989000",
+   "lesson": "nursing-01-nurses-language",
+   "point": "match-topic",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989001",
+   "lesson": "nursing-01-nurses-language",
+   "point": "match-topic",
+   "slot": "pair-1",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989002",
+   "lesson": "nursing-01-nurses-language",
+   "point": "match-topic",
+   "slot": "pair-2",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989003",
+   "lesson": "nursing-01-nurses-language",
+   "point": "match-topic",
+   "slot": "pair-3",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989004",
+   "lesson": "nursing-01-nurses-language",
+   "point": "wb-injury",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989005",
+   "lesson": "nursing-01-nurses-language",
+   "point": "wb-injury",
+   "slot": "gap1",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989006",
+   "lesson": "nursing-01-nurses-language",
+   "point": "wb-injury",
+   "slot": "gap2",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989007",
+   "lesson": "nursing-01-nurses-language",
+   "point": "choice-role",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989008",
+   "lesson": "nursing-01-nurses-language",
+   "point": "rsp-carer",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989009",
+   "lesson": "nursing-01-nurses-language",
+   "point": "gap-family",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989010",
+   "lesson": "nursing-01-nurses-language",
+   "point": "gap-family",
+   "slot": "gap1",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989011",
+   "lesson": "nursing-01-nurses-language",
+   "point": "gap-family",
+   "slot": "gap2",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989012",
+   "lesson": "nursing-01-nurses-language",
+   "point": "order-name",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989013",
+   "lesson": "nursing-01-nurses-language",
+   "point": "choice-name",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989014",
+   "lesson": "nursing-01-nurses-language",
+   "point": "choice-kind",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989015",
+   "lesson": "nursing-01-nurses-language",
+   "point": "rep-explain",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989016",
+   "lesson": "nursing-01-nurses-language",
+   "point": "rep-procedure",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989017",
+   "lesson": "nursing-01-nurses-language",
+   "point": "choice-honest",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989018",
+   "lesson": "nursing-01-nurses-language",
+   "point": "match-reassure",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989019",
+   "lesson": "nursing-01-nurses-language",
+   "point": "match-reassure",
+   "slot": "pair-1",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989020",
+   "lesson": "nursing-01-nurses-language",
+   "point": "match-reassure",
+   "slot": "pair-2",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989021",
+   "lesson": "nursing-01-nurses-language",
+   "point": "gap-rang",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989022",
+   "lesson": "nursing-01-nurses-language",
+   "point": "gap-rang",
+   "slot": "gap1",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989023",
+   "lesson": "nursing-01-nurses-language",
+   "point": "gap-rang",
+   "slot": "gap2",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989024",
+   "lesson": "nursing-01-nurses-language",
+   "point": "rsp-injection",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989025",
+   "lesson": "nursing-01-nurses-language",
+   "point": "order-question",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989026",
+   "lesson": "nursing-01-nurses-language",
+   "point": "rsp-frustrated",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989027",
+   "lesson": "nursing-01-nurses-language",
+   "point": "rep-looking",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989028",
+   "lesson": "nursing-01-nurses-language",
+   "point": "choice-anxious",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989029",
+   "lesson": "nursing-01-nurses-language",
+   "point": "match-verbs",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989030",
+   "lesson": "nursing-01-nurses-language",
+   "point": "match-verbs",
+   "slot": "pair-1",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989031",
+   "lesson": "nursing-01-nurses-language",
+   "point": "match-verbs",
+   "slot": "pair-2",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989032",
+   "lesson": "nursing-01-nurses-language",
+   "point": "match-verbs",
+   "slot": "pair-3",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989033",
+   "lesson": "nursing-01-nurses-language",
+   "point": "rsp-reason",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989034",
+   "lesson": "nursing-01-nurses-language",
+   "point": "spot-open",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989035",
+   "lesson": "nursing-01-nurses-language",
+   "point": "rep-right-thing",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989036",
+   "lesson": "nursing-01-nurses-language",
+   "point": "type-honest",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989037",
+   "lesson": "nursing-01-nurses-language",
+   "point": "rsp-empathy",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989038",
+   "lesson": "nursing-01-nurses-language",
+   "point": "rsp-hands",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989039",
+   "lesson": "nursing-01-nurses-language",
+   "point": "rsp-doctor",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989040",
+   "lesson": "nursing-01-nurses-language",
+   "point": "order-steps",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989041",
+   "lesson": "nursing-01-nurses-language",
+   "point": "choice-insist",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989042",
+   "lesson": "nursing-01-nurses-language",
+   "point": "spot-wants",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989043",
+   "lesson": "nursing-01-nurses-language",
+   "point": "rsp-acknowledge",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989044",
+   "lesson": "nursing-01-nurses-language",
+   "point": "rsp-offer",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989045",
+   "lesson": "nursing-01-nurses-language",
+   "point": "gap-meantime",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989046",
+   "lesson": "nursing-01-nurses-language",
+   "point": "gap-meantime",
+   "slot": "gap1",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989047",
+   "lesson": "nursing-01-nurses-language",
+   "point": "gap-meantime",
+   "slot": "gap2",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989048",
+   "lesson": "nursing-01-nurses-language",
+   "point": "rep-care",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989049",
+   "lesson": "nursing-01-nurses-language",
+   "point": "rsp-next",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-989050",
+   "lesson": "nursing-01-nurses-language",
+   "point": "rsp-bye",
+   "slot": "answer",
+   "issued": "2026-12-02"
   }
  ]
 }
