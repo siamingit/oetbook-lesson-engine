@@ -154,6 +154,10 @@
   "medicine-04-referral-letter": [
    987000,
    987999
+  ],
+  "nursing-02-whole-role-play": [
+   961000,
+   961999
   ]
  },
  "ids": [
@@ -10095,6 +10099,454 @@
    "point": "declines",
    "slot": "item",
    "issued": "2026-11-18"
+  },
+  {
+   "id": "oa-speaking-961000",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "start-new",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961001",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "feel-match",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961002",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "feel-match",
+   "slot": "pair-1",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961003",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "feel-match",
+   "slot": "pair-2",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961004",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "feel-match",
+   "slot": "pair-3",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961005",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "stage-task",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961006",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "rep-open",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961007",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "rsp-wait",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961008",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "rsp-work",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961009",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "wb-sprain",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961010",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "wb-sprain",
+   "slot": "gap1",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961011",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "wb-sprain",
+   "slot": "gap2",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961012",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "wb-sprain",
+   "slot": "gap3",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961013",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "rsp-pain",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961014",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "rsp-sprain",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961015",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "match-xray",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961016",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "match-xray",
+   "slot": "pair-1",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961017",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "match-xray",
+   "slot": "pair-2",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961018",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "match-xray",
+   "slot": "pair-3",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961019",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "rsp-frust",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961020",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "rsp-press",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961021",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "rsp-care",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961022",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "match-relief",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961023",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "match-relief",
+   "slot": "pair-1",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961024",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "match-relief",
+   "slot": "pair-2",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961025",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "match-relief",
+   "slot": "pair-3",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961026",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "err-raise",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961027",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "rsp-desk",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961028",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "gap-recover",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961029",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "gap-recover",
+   "slot": "gap1",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961030",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "gap-recover",
+   "slot": "gap2",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961031",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "rsp-help",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961032",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c1-start",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961033",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c1-wait",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961034",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c1-work",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961035",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c1-sum",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961036",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c1-pain",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961037",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c1-sprain",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961038",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c1-xray",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961039",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c1-press",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961040",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c1-care",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961041",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c1-relief",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961042",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c1-feet",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961043",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c1-desk",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961044",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c1-recover",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961045",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c1-close",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961046",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "start-two",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961047",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "order-read",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961048",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "wb-mrsa",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961049",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "wb-mrsa",
+   "slot": "gap1",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961050",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "wb-mrsa",
+   "slot": "gap2",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961051",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "wb-mrsa",
+   "slot": "gap3",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961052",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "rsp-dirty",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961053",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c2-start",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961054",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c2-concern",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961055",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c2-knows",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961056",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c2-explain",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961057",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c2-ill",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961058",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c2-dirty",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961059",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c2-aprons",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961060",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c2-treat",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961061",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c2-visits",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961062",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c2-laundry",
+   "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-961063",
+   "lesson": "nursing-02-whole-role-play",
+   "point": "c2-close",
+   "slot": "answer",
+   "issued": "2026-12-02"
   }
  ]
 }
