@@ -147,6 +147,14 @@ async function probeIn(m, send, ev) {
     if (loading) await sleep(200);
   }
   await sleep(1600);                         // the board's entrance and the guard settle
+  // An entrance that started late can still be running at 1.6 s: a row in focus fading in (`t-in`) was measured at
+  // opacity 0.77, and its label at 3.98:1 that is 7:1 once drawn (nursing-04 122, 2026-12-02). So wait, up to 4 s
+  // more, until no animation with an end is running; an endless one (the recording dot's pulse) is not waited for.
+  for (let i = 0; i < 20; i++) {
+    if (!(await ev(`document.getAnimations().some(a => a.playState === 'running'
+      && Number.isFinite(a.effect && a.effect.getComputedTiming ? a.effect.getComputedTiming().endTime : Infinity))`))) break;
+    await sleep(200);
+  }
   const res = await ev(MEASURE);
   res.loading = await ev(`/Loading/.test(document.body.innerText || '')`);
   const r = await ev(`(()=>{ const b=document.querySelector('.frame').getBoundingClientRect(); return [b.left,b.top,b.width,b.height]; })()`);
