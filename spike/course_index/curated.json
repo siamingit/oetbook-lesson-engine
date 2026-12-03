@@ -971,6 +971,46 @@
    "methods": [],
    "continues_in": [],
    "topics": []
+  },
+  "nursing-01-nurses-language": {
+   "session": "The first lesson of the Nursing profession course, OET for Nurses (issue #274), adapted from the owner's recorded Speaking Nursing session with no slide copied (ADR 047), and built to the owner's rule that a Speaking lesson teaches language first, in everyday spoken English (ADR 057): the nursing topics on the card, who the nurse speaks with (the patient, a family member or a carer, and how to open with each), the four kinds of conversation, each with a bank of conversational nurse lines, its words and speaking practice, a short recap of card reading, and the moves of his walk-through (opening, reassuring, explaining a procedure, persuading a worried parent, ending), rebuilt on the lesson's own lines and short card lines from our sets. Every exam fact comes from docs/speaking-facts.md. Its id's number is its place in the course (AGENTS.md 10b).",
+   "position": 1,
+   "facts": [],
+   "methods": [],
+   "continues_in": [],
+   "topics": []
+  },
+  "nursing-02-whole-role-play": {
+   "session": "An authored lesson (ADR 047, no recorded source) on the owner's walk-through method, the second of the Nursing profession course, OET for Nurses (issue #274), built to the owner's rule that a Speaking lesson teaches language first, in everyday spoken English (ADR 057): both cards of our set oa-ss-nur-0008, card 1 read with his method, then built stage by stage with the student speaking at every step, each stage naming the Speaking lesson that taught it, then card 1 whole (the model, then the student's turn) and card 2 whole; its closing points to the set's practice page. Every exam fact comes from docs/speaking-facts.md. Its id's number is its place in the course (AGENTS.md 10b).",
+   "position": 2,
+   "facts": [],
+   "methods": [],
+   "continues_in": [],
+   "topics": []
+  },
+  "nursing-03-isbar-letter": {
+   "session": "The third lesson of the Nursing profession course, OET for Nurses (issue #274), adapted from the owner's recorded Writing Nursing session with no slide copied (ADR 047): his review of ISBAR and its benefits, the whole case notes of our set oa-ws-nur-0008 sorted into I-S-B-A-R and into what the reader needs and what it does not, the urgent request first on the lesson's own short three-line case, the greeting and the ending that go together, and the assessment criteria as a checklist. Every exam fact comes from docs/writing-facts.md. Its id's number is its place in the course (AGENTS.md 10b).",
+   "position": 3,
+   "facts": [],
+   "methods": [],
+   "continues_in": [],
+   "topics": []
+  },
+  "nursing-04-referral-letter": {
+   "session": "An authored lesson (ADR 047, no recorded source), the fourth of the Nursing profession course, OET for Nurses (issue #274): a whole referral letter written slowly, word by word, from the task, the notes a new reader needs and the paragraph plan to each part, written by the student before the model, the whole letter on one board, and a final check, each step naming the Writing lesson that taught it; the case notes are our own set oa-ws-nur-0005, shown whole in the lesson. Every exam fact comes from docs/writing-facts.md. Its id's number is its place in the course (AGENTS.md 10b).",
+   "position": 4,
+   "facts": [],
+   "methods": [],
+   "continues_in": [],
+   "topics": []
+  },
+  "nursing-05-discharge-letter": {
+   "session": "An authored lesson (ADR 047, no recorded source), the fifth and last of the Nursing profession course, OET for Nurses (issue #274): a whole discharge letter in the same steps a little faster, with what is new here: a reader who knows the patient, the care that goes on at home and the changes to the medicines, written by the student before the model, the whole letter on one board, and a final check; the case notes are our own set oa-ws-nur-0004, shown whole in the lesson. Every exam fact comes from docs/writing-facts.md. Its id's number is its place in the course (AGENTS.md 10b).",
+   "position": 5,
+   "facts": [],
+   "methods": [],
+   "continues_in": [],
+   "topics": []
   }
  }
 }
