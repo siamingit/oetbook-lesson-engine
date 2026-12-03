@@ -32,12 +32,19 @@ jobs:
       # set. Without one the job fails rather than skip, as the release-answers job does.
       # The runner has no ffmpeg. The apt one (6.1) decodes an AAC file without the edit list's
       # end trim, about 20 ms long, so the publish step's length check fails on files that pass
-      # with the owner's ffmpeg 9.0 (2026-11-09, #194). CI uses a static 9.0 build instead.
+      # with the owner's ffmpeg 9.0 (2026-11-09, #194). CI uses a static 9.x build instead.
+      # The builds site keeps only the newest point release of each line (9.0 went away
+      # by 2026-12-02 and the step got a 404), so the step picks the 9.x build it lists now.
       - name: ffmpeg
         timeout-minutes: 5
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           base=https://github.com/BtbN/FFmpeg-Builds/releases/download/latest
-          name=ffmpeg-n9.0-latest-linux64-gpl-9.0
+          name=$(gh api repos/BtbN/FFmpeg-Builds/releases/latest --jq '.assets[].name' \
+            | grep -E '^ffmpeg-n9\.[0-9]+-latest-linux64-gpl-9\.[0-9]+\.tar\.xz$' | sort -V | tail -1)
+          name=${name%.tar.xz}
+          if [ -z "$name" ]; then echo "No ffmpeg 9.x linux64-gpl build listed"; exit 1; fi
           curl -fsSL --retry 3 "$base/$name.tar.xz" -o "$RUNNER_TEMP/ffmpeg.tar.xz"
           tar -xJf "$RUNNER_TEMP/ffmpeg.tar.xz" -C "$RUNNER_TEMP"
           echo "$RUNNER_TEMP/$name/bin" >> "$GITHUB_PATH"

@@ -54,12 +54,14 @@ CURATED = ROOT / "spike" / "course_index" / "curated.json"
 FACTS_MD = DOCS / "listening-facts.md"
 
 FORMAT = "oetbook-public-course-index"
-SCHEMA_VERSION = "1.4"           # 1.1 (2026-10-25): the Writing course; 1.2 (2026-11-14): the Speaking course;
+SCHEMA_VERSION = "1.5"           # 1.1 (2026-10-25): the Writing course; 1.2 (2026-11-14): the Speaking course;
                                  # 1.3 (2026-11-15): a lesson's place in its course (`position`, ADR 038 amendment);
-                                 # 1.4 (2026-11-21): the Medicine course, OET for Doctors (issue #265)
+                                 # 1.4 (2026-11-21): the Medicine course, OET for Doctors (issue #265);
+                                 # 1.5 (2026-12-02): the Nursing course, OET for Nurses (issue #283)
 COURSES = [("grammar", "Grammar"), ("vocabulary", "Vocabulary"),
            ("reading", "Reading"), ("listening", "Listening"), ("writing", "Writing"),
-           ("speaking", "Speaking"), ("medicine", "OET for Doctors")]
+           ("speaking", "Speaking"), ("medicine", "OET for Doctors"),
+           ("nursing", "OET for Nurses")]
 PRACTICE_COURSES = ("reading", "listening")
 
 # A thought's or a board's label may open with the layout's own words (ADR 007,

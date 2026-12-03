@@ -1,8 +1,8 @@
 # Course index
 
-What each lesson teaches, and where. Generated from `docs/course-index.json` by `spike/scripts/build_public_course_index.py`; never edit it by hand. Schema: `docs/course-index.schema.json`, version 1.4; decision: `docs/adr/038-public-course-index.md`.
+What each lesson teaches, and where. Generated from `docs/course-index.json` by `spike/scripts/build_public_course_index.py`; never edit it by hand. Schema: `docs/course-index.schema.json`, version 1.5; decision: `docs/adr/038-public-course-index.md`.
 
-48 lessons, 831 sections, 1217 board topics, 6926 teaching points, 645 rules and 66 warnings, 488 terms, 180 OET facts, 74 methods, 602 vocabulary items (189 from the word bank), 62 practice questions and note forms, 165 links to other lessons, 904 topics in the topic index.
+53 lessons, 983 sections, 1374 board topics, 7590 teaching points, 691 rules and 66 warnings, 488 terms, 180 OET facts, 74 methods, 621 vocabulary items (189 from the word bank), 62 practice questions and note forms, 206 links to other lessons, 997 topics in the topic index.
 
 Times are minutes:seconds into the lesson's player. Ids (lessons, sections, boards, blocks, utterances) are the lesson bundle's (docs/04-LESSON-BUNDLE.md §4).
 
@@ -13,6 +13,7 @@ Times are minutes:seconds into the lesson's player. Ids (lessons, sections, boar
 - Writing: [OET Writing: Overview](#writing-01-overview), [OET Writing: Assessment Criteria](#writing-02-assessment-criteria), [OET Writing: Letter Structure](#writing-03-letter-structure), [OET Writing: The Opening Paragraph](#writing-04-introduction), [OET Writing: Information Flow](#writing-05-information-flow), [OET Writing: Word Order](#writing-06-word-order), [OET Writing: Organising the Letter](#writing-07-organisation), [OET Writing: Reading the Task and the Case Notes](#writing-08-reading-the-task)
 - Speaking: [OET Speaking: The Test and the Role-Play](#speaking-01-the-test), [OET Speaking: Reading the Card](#speaking-02-reading-the-card), [OET Speaking: Starting the Role-Play](#speaking-03-starting), [OET Speaking: Sounding Clear](#speaking-10-sounding-clear), [OET Speaking: Asking Questions](#speaking-04-asking-questions), [OET Speaking: Taking a History](#speaking-05-taking-a-history), [OET Speaking: Keeping Going](#speaking-11-keeping-going), [OET Speaking: Finding the Patient's Concerns](#speaking-06-patient-concerns), [OET Speaking: Showing Empathy and Reassuring](#speaking-12-empathy-and-reassurance), [OET Speaking: Explaining Clearly](#speaking-08-explaining), [OET Speaking: Giving Advice](#speaking-09-giving-advice), [OET Speaking: Persuading a Reluctant Patient](#speaking-07-persuading), [OET Speaking: When a Patient Is Angry or Upset](#speaking-13-angry-or-upset), [OET Speaking: Ending the Role-Play](#speaking-14-ending)
 - OET for Doctors: [OET Speaking for Doctors: A Doctor's Language](#medicine-01-doctors-language), [OET Speaking for Doctors: A Whole Role-Play](#medicine-02-whole-role-play), [OET Writing for Doctors: Notes, Readers and Medicines](#medicine-03-notes-readers-medicines), [OET Writing for Doctors: A Referral Letter](#medicine-04-referral-letter), [OET Writing for Doctors: A Discharge Letter](#medicine-05-discharge-letter)
+- OET for Nurses: [OET Speaking for Nurses: A Nurse's Language](#nursing-01-nurses-language), [OET Speaking for Nurses: A Whole Role-Play](#nursing-02-whole-role-play), [OET Writing for Nurses: ISBAR and the Case Notes](#nursing-03-isbar-letter), [OET Writing for Nurses: A Referral Letter](#nursing-04-referral-letter), [OET Writing for Nurses: A Discharge Letter](#nursing-05-discharge-letter)
 
 ---
 
@@ -768,6 +769,8 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - referred to by OET Writing: Information Flow (`writing-05-information-flow`), "Time and tense" at 19:59, about section `page-11`
 - referred to by OET Writing: Word Order (`writing-06-word-order`), "Three errors to avoid" at 9:42, about section `page-14`
 - referred to by OET Writing for Doctors: A Referral Letter (`medicine-04-referral-letter`), "How he is today" at 19:13
+- referred to by OET Writing for Nurses: ISBAR and the Case Notes (`nursing-03-isbar-letter`), "A time marker first" at 23:19
+- referred to by OET Writing for Nurses: A Referral Letter (`nursing-04-referral-letter`), "Steroids and oedema" at 24:59
 - continues in Grammar for OET: Verb Use (`grammar-02-verb-use`): Verb Use practises choosing the tense, and the active or the passive, taught here.
 
 
@@ -1089,6 +1092,7 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - 46:20 refers to Grammar for OET: Verb Tenses (`grammar-01-verb-tenses`), "Passive forms of the verb tenses" (in `pages-08-09_t4.s1.u5`)
 - 46:20 refers to Grammar for OET: Verb Tenses (`grammar-01-verb-tenses`), "Verb tenses" (in `pages-08-09_t4.s1.u5`)
 - referred to by Grammar for OET: Nominalisation (`grammar-03-nominalization`), "Introduction" at 0:16
+- referred to by OET Writing for Nurses: ISBAR and the Case Notes (`nursing-03-isbar-letter`), "Active or passive" at 24:17
 - continues from Grammar for OET: Verb Tenses (`grammar-01-verb-tenses`): Verb Use practises choosing the tense, and the active or the passive, taught here.
 
 
@@ -2020,6 +2024,7 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - referred to by OET Writing: Information Flow (`writing-05-information-flow`), "Signal words" at 4:10, about section `pages-11-12`
 - referred to by OET Writing: Word Order (`writing-06-word-order`), "A paragraph corrected" at 17:30, about section `page-7`
 - referred to by OET Writing for Doctors: A Referral Letter (`medicine-04-referral-letter`), "Blood pressure" at 32:09
+- referred to by OET Writing for Nurses: A Referral Letter (`nursing-04-referral-letter`), "Dressings and compression" at 32:01
 - continues in Grammar for OET: Relative Clauses and Participle Clauses (`grammar-06-clause`): Relative and participle clauses build on the clauses and joining words taught here.
 - continues in Grammar for OET: Punctuation (`grammar-07-punctuation`): Punctuation teaches the comma in complex and compound sentences.
 
@@ -2283,6 +2288,7 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - referred to by OET Writing: The Opening Paragraph (`writing-04-introduction`), "Relative clauses" at 8:41, about section `page-6`
 - referred to by OET Writing: The Opening Paragraph (`writing-04-introduction`), "Appositives and ages" at 12:22, about section `pages-07-08`
 - referred to by OET Writing for Doctors: A Referral Letter (`medicine-04-referral-letter`), "What you ask for" at 36:24
+- referred to by OET Writing for Nurses: A Referral Letter (`nursing-04-referral-letter`), "Steroids and oedema" at 26:07
 - continues from Grammar for OET: Complex sentences (`grammar-05-complex-compound`): Relative and participle clauses build on the clauses and joining words taught here.
 
 
@@ -2824,6 +2830,9 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - referred to by OET Writing for Doctors: Notes, Readers and Medicines (`medicine-03-notes-readers-medicines`), "Abbreviations by reader" at 25:00
 - referred to by OET Writing for Doctors: A Referral Letter (`medicine-04-referral-letter`), "How he is today" at 16:57
 - referred to by OET Writing for Doctors: A Discharge Letter (`medicine-05-discharge-letter`), "What happened today" at 17:59
+- referred to by OET Writing for Nurses: ISBAR and the Case Notes (`nursing-03-isbar-letter`), "Check the criteria" at 32:05
+- referred to by OET Writing for Nurses: A Referral Letter (`nursing-04-referral-letter`), "The injury" at 21:39
+- referred to by OET Writing for Nurses: A Discharge Letter (`nursing-05-discharge-letter`), "The reaction" at 19:35
 - continues from Grammar for OET: Complex sentences (`grammar-05-complex-compound`): Punctuation teaches the comma in complex and compound sentences.
 
 
@@ -3145,6 +3154,7 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - referred to by OET Writing: Word Order (`writing-06-word-order`), "The verb and its object; the time first" at 6:07, about section `page-8`
 - referred to by OET Writing for Doctors: A Referral Letter (`medicine-04-referral-letter`), "What was tried" at 30:00
 - referred to by OET Writing for Doctors: A Discharge Letter (`medicine-05-discharge-letter`), "What happened today" at 17:43
+- referred to by OET Writing for Nurses: A Discharge Letter (`nursing-05-discharge-letter`), "The reaction" at 19:24
 
 
 ---
@@ -8056,6 +8066,7 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - referred to by OET Writing: Letter Structure (`writing-03-letter-structure`), "The Writing paper" at 1:52, about section `page-8`
 - referred to by OET Writing: Reading the Task and the Case Notes (`writing-08-reading-the-task`), "The five minutes" at 1:25, about section `page-8`
 - referred to by OET Writing: Reading the Task and the Case Notes (`writing-08-reading-the-task`), "The five minutes" at 2:23, about section `pages-06-07`
+- referred to by OET Writing for Nurses: ISBAR and the Case Notes (`nursing-03-isbar-letter`), "Letters nurses write" at 2:56
 
 
 <a id="writing-02-assessment-criteria"></a>
@@ -8351,6 +8362,7 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - referred to by OET Writing: Organising the Letter (`writing-07-organisation`), "Organisation and Layout" at 1:26, about section `page-18`
 - referred to by OET Writing: Reading the Task and the Case Notes (`writing-08-reading-the-task`), "Reading the Writing Task" at 6:05, about section `pages-09-10-11`
 - referred to by OET Writing for Doctors: Notes, Readers and Medicines (`medicine-03-notes-readers-medicines`), "Why you write" at 10:31
+- referred to by OET Writing for Nurses: ISBAR and the Case Notes (`nursing-03-isbar-letter`), "What ISBAR is" at 5:23
 
 
 <a id="writing-03-letter-structure"></a>
@@ -8604,6 +8616,8 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - referred to by OET Writing: Reading the Task and the Case Notes (`writing-08-reading-the-task`), "Introduction" at 0:03, about section `pages-04-05`
 - referred to by OET Writing: Reading the Task and the Case Notes (`writing-08-reading-the-task`), "The five minutes" at 1:25, about section `added-02`
 - referred to by OET Writing for Doctors: A Referral Letter (`medicine-04-referral-letter`), "Top of the letter" at 12:09
+- referred to by OET Writing for Nurses: ISBAR and the Case Notes (`nursing-03-isbar-letter`), "The letter's top" at 28:09
+- referred to by OET Writing for Nurses: A Referral Letter (`nursing-04-referral-letter`), "Top of the letter" at 15:52
 
 
 <a id="writing-04-introduction"></a>
@@ -8878,6 +8892,9 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - referred to by OET Writing: Organising the Letter (`writing-07-organisation`), "The ISBAR approach" at 7:16, about section `pages-12-13`
 - referred to by OET Writing for Doctors: A Referral Letter (`medicine-04-referral-letter`), "The first sentence" at 14:22
 - referred to by OET Writing for Doctors: A Discharge Letter (`medicine-05-discharge-letter`), "The opening sentence" at 15:32
+- referred to by OET Writing for Nurses: ISBAR and the Case Notes (`nursing-03-isbar-letter`), "I: Identify" at 6:32
+- referred to by OET Writing for Nurses: A Referral Letter (`nursing-04-referral-letter`), "The first sentence" at 18:00
+- referred to by OET Writing for Nurses: A Discharge Letter (`nursing-05-discharge-letter`), "The opening sentence" at 16:59
 - continues from OET Writing: Reading the Task and the Case Notes (`writing-08-reading-the-task`): the closing names it as the next lesson
 
 
@@ -9133,6 +9150,8 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - 35:52 refers to OET Writing: Organising the Letter (`writing-07-organisation`), "Chronological or thematic" (in `page-11_t1.s4.u2`)
 - referred to by OET Writing for Doctors: A Referral Letter (`medicine-04-referral-letter`), "His background" at 4:06
 - referred to by OET Writing for Doctors: A Discharge Letter (`medicine-05-discharge-letter`), "The ECG result" at 19:11
+- referred to by OET Writing for Nurses: ISBAR and the Case Notes (`nursing-03-isbar-letter`), "A time marker first" at 23:19
+- referred to by OET Writing for Nurses: A Referral Letter (`nursing-04-referral-letter`), "Her background" at 4:38
 - continues in OET Writing: Organising the Letter (`writing-07-organisation`): the closing names it as the next lesson
 
 
@@ -9329,6 +9348,9 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - 18:49 refers to Vocabulary for OET: Word Forms and Sentence Structure (`vocabulary-01-word-forms`), "Choosing the right word form" (in `pages-10-11_t3.s5.u2`)
 - referred to by OET Writing for Doctors: A Referral Letter (`medicine-04-referral-letter`), "How he is today" at 16:44
 - referred to by OET Writing for Doctors: A Discharge Letter (`medicine-05-discharge-letter`), "The TSH request" at 29:29
+- referred to by OET Writing for Nurses: ISBAR and the Case Notes (`nursing-03-isbar-letter`), "One idea per sentence" at 25:04
+- referred to by OET Writing for Nurses: A Referral Letter (`nursing-04-referral-letter`), "The injury" at 20:07
+- referred to by OET Writing for Nurses: A Discharge Letter (`nursing-05-discharge-letter`), "The staff training" at 26:26
 
 
 <a id="writing-07-organisation"></a>
@@ -9568,6 +9590,9 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - referred to by OET Writing for Doctors: Notes, Readers and Medicines (`medicine-03-notes-readers-medicines`), "How urgent is it?" at 12:08
 - referred to by OET Writing for Doctors: A Referral Letter (`medicine-04-referral-letter`), "One theme a paragraph" at 10:54
 - referred to by OET Writing for Doctors: A Discharge Letter (`medicine-05-discharge-letter`), "The paragraph plan" at 12:20
+- referred to by OET Writing for Nurses: ISBAR and the Case Notes (`nursing-03-isbar-letter`), "Introduction" at 0:17
+- referred to by OET Writing for Nurses: A Referral Letter (`nursing-04-referral-letter`), "One theme a paragraph" at 14:24
+- referred to by OET Writing for Nurses: A Discharge Letter (`nursing-05-discharge-letter`), "The paragraph plan" at 14:04
 - continues from OET Writing: Information Flow (`writing-05-information-flow`): the closing names it as the next lesson
 
 
@@ -9788,6 +9813,9 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - referred to by OET Writing for Doctors: Notes, Readers and Medicines (`medicine-03-notes-readers-medicines`), "Introduction" at 0:14
 - referred to by OET Writing for Doctors: A Referral Letter (`medicine-04-referral-letter`), "The Writing Task" at 1:56
 - referred to by OET Writing for Doctors: A Discharge Letter (`medicine-05-discharge-letter`), "Task and reader" at 2:30
+- referred to by OET Writing for Nurses: ISBAR and the Case Notes (`nursing-03-isbar-letter`), "The paper, in brief" at 4:38
+- referred to by OET Writing for Nurses: A Referral Letter (`nursing-04-referral-letter`), "The Writing Task" at 2:03
+- referred to by OET Writing for Nurses: A Discharge Letter (`nursing-05-discharge-letter`), "Task and reader" at 2:36
 - continues in OET Writing: The Opening Paragraph (`writing-04-introduction`): the closing names it as the next lesson
 
 
@@ -10237,6 +10265,8 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - referred to by OET Speaking: Starting the Role-Play (`speaking-03-starting`), "Introduction" at 0:17
 - referred to by OET Speaking for Doctors: A Doctor's Language (`medicine-01-doctors-language`), "The setting comes first" at 2:11
 - referred to by OET Speaking for Doctors: A Whole Role-Play (`medicine-02-whole-role-play`), "The first card" at 1:49
+- referred to by OET Speaking for Nurses: A Nurse's Language (`nursing-01-nurses-language`), "Any nursing role" at 5:15
+- referred to by OET Speaking for Nurses: A Whole Role-Play (`nursing-02-whole-role-play`), "The first card" at 1:55
 - continues in OET Speaking: Starting the Role-Play (`speaking-03-starting`): the closing names it as the next lesson
 - continues from OET Speaking: The Test and the Role-Play (`speaking-01-the-test`): the closing names it as the next lesson
 
@@ -10572,6 +10602,8 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - 30:20 refers to OET Speaking: Asking Questions (`speaking-04-asking-questions`) (in `added-29_t1.s1.u6`)
 - referred to by OET Speaking for Doctors: A Doctor's Language (`medicine-01-doctors-language`), "Greet by the setting" at 8:15
 - referred to by OET Speaking for Doctors: A Whole Role-Play (`medicine-02-whole-role-play`), "Do I know her?" at 2:47
+- referred to by OET Speaking for Nurses: A Nurse's Language (`nursing-01-nurses-language`), "Opening with a relative" at 8:23
+- referred to by OET Speaking for Nurses: A Whole Role-Play (`nursing-02-whole-role-play`), "Do I know her?" at 2:55
 - continues from OET Speaking: Reading the Card (`speaking-02-reading-the-card`): the closing names it as the next lesson
 
 
@@ -11322,6 +11354,8 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 - referred to by OET Speaking: Starting the Role-Play (`speaking-03-starting`), "Closing" at 30:20
 - referred to by OET Speaking for Doctors: A Doctor's Language (`medicine-01-doctors-language`), "Where, when, how long" at 10:28
 - referred to by OET Speaking for Doctors: A Whole Role-Play (`medicine-02-whole-role-play`), "Her work" at 8:59
+- referred to by OET Speaking for Nurses: A Nurse's Language (`nursing-01-nurses-language`), "Lines for asking" at 18:35
+- referred to by OET Speaking for Nurses: A Whole Role-Play (`nursing-02-whole-role-play`), "Her work" at 9:17
 
 
 <a id="speaking-05-taking-a-history"></a>
@@ -12802,6 +12836,7 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 ### Links to other lessons
 
 - referred to by OET Speaking for Doctors: A Doctor's Language (`medicine-01-doctors-language`), "Showing empathy" at 29:46
+- referred to by OET Speaking for Nurses: A Nurse's Language (`nursing-01-nurses-language`), "Lines for reassuring" at 13:43
 
 
 <a id="speaking-08-explaining"></a>
@@ -13158,6 +13193,11 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 *Rules on the boards*
 
 - 38:33 Practise: keep a word bank of plain words for one condition. Look at it again each week.
+
+### Links to other lessons
+
+- referred to by OET Speaking for Nurses: A Nurse's Language (`nursing-01-nurses-language`), "Lines for explaining" at 11:20
+- referred to by OET Speaking for Nurses: A Whole Role-Play (`nursing-02-whole-role-play`), "The wait, the reason" at 7:37
 
 
 <a id="speaking-09-giving-advice"></a>
@@ -13567,6 +13607,10 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 
 - 36:23 Practise: pick one piece of advice for your profession. Say it in three ways.
 
+### Links to other lessons
+
+- referred to by OET Speaking for Nurses: A Whole Role-Play (`nursing-02-whole-role-play`), "Work and the ankle" at 19:46
+
 
 <a id="speaking-07-persuading"></a>
 
@@ -13900,6 +13944,10 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 *Rules on the boards*
 
 - 31:27 Practise: think of one patient who says no. Acknowledge, then offer a first step.
+
+### Links to other lessons
+
+- referred to by OET Speaking for Nurses: A Nurse's Language (`nursing-01-nurses-language`), "Lines for persuading" at 16:01
 
 
 <a id="speaking-13-angry-or-upset"></a>
@@ -14281,6 +14329,10 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 
 - 35:15 Practise: think of a request you can't say yes to at work. Say no using the four steps.
 
+### Links to other lessons
+
+- referred to by OET Speaking for Nurses: A Nurse's Language (`nursing-01-nurses-language`), "When a relative insists" at 31:13
+
 
 <a id="speaking-14-ending"></a>
 
@@ -14614,6 +14666,11 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 *Rules on the boards*
 
 - 30:06 Practise: sum up and safety-net a plan from your profession. For whole role-plays, go to your profession's course.
+
+### Links to other lessons
+
+- referred to by OET Speaking for Nurses: A Nurse's Language (`nursing-01-nurses-language`), "Ending warmly" at 35:12
+- referred to by OET Speaking for Nurses: A Whole Role-Play (`nursing-02-whole-role-play`), "When to get help" at 22:08
 
 
 ---
@@ -16324,12 +16381,1653 @@ First moment each word is taught. Word-bank items carry their `lx:` ID; their me
 
 ---
 
+# OET for Nurses
+
+| # | Lesson | Lesson ID | Length | Sections | Approved |
+|---|---|---|---|---|---|
+| 1 | OET Speaking for Nurses: A Nurse's Language | `nursing-01-nurses-language` | 37:48 | 34 | 2026-12-02 22:47 (siavash) |
+| 2 | OET Speaking for Nurses: A Whole Role-Play | `nursing-02-whole-role-play` | 44:54 | 30 | 2026-12-02 22:47 (siavash) |
+| 3 | OET Writing for Nurses: ISBAR and the Case Notes | `nursing-03-isbar-letter` | 36:03 | 33 | 2026-12-02 22:47 (siavash) |
+| 4 | OET Writing for Nurses: A Referral Letter | `nursing-04-referral-letter` | 39:46 | 25 | 2026-12-02 22:47 (siavash) |
+| 5 | OET Writing for Nurses: A Discharge Letter | `nursing-05-discharge-letter` | 32:40 | 30 | 2026-12-02 22:47 (siavash) |
+
+<a id="nursing-01-nurses-language"></a>
+
+## 1. OET Speaking for Nurses: A Nurse's Language
+
+- Lesson ID and folder: `nursing-01-nurses-language` (folder `nursing-01-nurses-language`); course nursing, lesson 1; length 37:48; bundle format 1.24
+- Status: approved by siavash, 2026-12-02 22:47
+- Description: Learn a nurse's language for the Speaking role-play: common topics; talking with patients, parents and carers; and the four kinds of talk (explaining, reassuring, persuading and asking). Then follow a conversation with a frightened parent, move by move.
+- Original session: folder `source`: `source/video.mp4`, None long, partial hash `c7f48f1982a20fc0`; deck `source/slides.pdf`, None pages
+  - The first lesson of the Nursing profession course, OET for Nurses (issue #274), adapted from the owner's recorded Speaking Nursing session with no slide copied (ADR 047), and built to the owner's rule that a Speaking lesson teaches language first, in everyday spoken English (ADR 057): the nursing topics on the card, who the nurse speaks with (the patient, a family member or a carer, and how to open with each), the four kinds of conversation, each with a bank of conversational nurse lines, its words and speaking practice, a short recap of card reading, and the moves of his walk-through (opening, reassuring, explaining a procedure, persuading a worried parent, ending), rebuilt on the lesson's own lines and short card lines from our sets. Every exam fact comes from docs/speaking-facts.md. Its id's number is its place in the course (AGENTS.md 10b).
+- Parts: Nursing topics; Who you talk to; Four kinds of talk; A nurse's card; A frightened parent; Explaining and insisting; What happens next
+
+### Sections
+
+#### 0:00 Introduction (`page-100`, intro)
+
+- 0:00 **Title board**
+  - 0:00 the lesson title, then what the lesson is about
+- 1:00 **Contents board**
+  - 1:01 each category, revealed as it is named
+
+#### 1:56 Common nursing topics (`added-01`, authored)
+
+- 1:56 **Common nursing topics**
+  - 1:56 five topics
+  - 2:46 and more
+  - 2:59 your turn
+  - 3:11 the answers
+
+*Rules on the boards*
+
+- 2:46 Other topics: lifestyle and changes to medicines. Practise many topics, and learn their words.
+
+#### 3:21 Words for injuries (`added-02`, authored)
+
+- 3:21 **Words for injuries**
+  - 3:21 six words
+  - 4:12 a word family
+  - 4:31 your turn
+  - 4:42 the answers
+
+#### 4:51 Any nursing role (`added-03`, authored)
+
+- 4:51 **Any nursing role**
+  - 4:51 five roles
+  - 5:15 the card helps
+  - 5:31 your turn
+  - 5:44 the answer
+
+*Rules on the boards*
+
+- 5:15 The card gives you enough information for the task. The words in brackets add more detail.
+
+#### 5:50 Patient, parent, carer (`added-04`, authored)
+
+- 5:50 **Patient, parent, carer**
+  - 5:50 who
+  - 6:32 the tone
+  - 6:39 your turn
+  - 6:59 the model
+
+*Rules on the boards*
+
+- 6:32 Change your tone for the person in front of you.
+
+#### 7:12 Words for families (`added-05`, authored)
+
+- 7:12 **Words for families**
+  - 7:12 five words
+  - 7:51 stress
+  - 8:05 your turn
+  - 8:16 the answers
+
+#### 8:23 Opening with a relative (`added-06`, authored)
+
+- 8:23 **Opening with a relative**
+  - 8:23 three steps
+  - 8:52 a carer
+  - 8:58 your turn
+  - 9:10 the answer
+
+#### 9:16 Names as given (`added-07`, authored)
+
+- 9:16 **Names as given**
+  - 9:16 names
+  - 9:47 why
+  - 9:50 your turn
+  - 10:03 the answer
+
+*Rules on the boards*
+
+- 9:47 A name is personal. Use it as they give it.
+
+#### 10:11 Four kinds of talk (`added-08`, authored)
+
+- 10:11 **Four kinds of talk**
+  - 10:11 four kinds
+  - 10:45 the main one
+  - 10:56 your turn
+  - 11:11 the answer
+
+*Rules on the boards*
+
+- 10:45 A role-play mixes them. Usually one is the main one. Find it on the card.
+
+#### 11:20 Lines for explaining (`added-09`, authored)
+
+- 11:20 **Lines for explaining**
+  - 11:20 six lines
+  - 11:47 three more
+  - 12:01 first… and then…
+  - 12:09 your turn, then the model
+
+#### 12:31 Words for explaining (`added-10`, authored)
+
+- 12:31 **Words for explaining**
+  - 12:31 six words
+  - 13:14 stress
+  - 13:21 your turn
+  - 13:36 the model
+
+#### 13:43 Lines for reassuring (`added-11`, authored)
+
+- 13:43 **Lines for reassuring**
+  - 13:43 six lines
+  - 14:16 three more
+  - 14:31 true
+  - 14:37 your turn
+  - 14:49 the answer
+
+*Rules on the boards*
+
+- 14:31 Reassure only with what is true.
+
+#### 14:59 Words for reassuring (`added-12`, authored)
+
+- 14:59 **Words for reassuring**
+  - 14:59 five phrases
+  - 15:31 rest assured
+  - 15:40 your turn
+  - 15:52 the answers
+
+#### 16:01 Lines for persuading (`added-13`, authored)
+
+- 16:01 **Lines for persuading**
+  - 16:01 six lines
+  - 16:27 three more
+  - 16:42 would and the past
+  - 16:57 your turn
+  - 17:08 the answers
+
+#### 17:15 Words for persuading (`added-14`, authored)
+
+- 17:15 **Words for persuading**
+  - 17:15 six words
+  - 17:56 convince
+  - 18:04 your turn
+  - 18:23 the model
+
+*Rules on the boards*
+
+- 17:56 Persuade: change what they do. Reassure: change how they feel.
+
+#### 18:35 Lines for asking (`added-15`, authored)
+
+- 18:35 **Lines for asking**
+  - 18:35 six lines
+  - 18:56 three more
+  - 19:10 open, then closed
+  - 19:22 your turn
+  - 19:35 the answer
+
+*Rules on the boards*
+
+- 19:10 Open first: How are you getting on? Then closed, to check: Does he cough?
+
+#### 19:42 Words for feelings (`added-16`, authored)
+
+- 19:42 **Words for feelings**
+  - 19:42 five words
+  - 20:12 name it
+  - 20:17 your turn
+  - 20:36 the model
+
+#### 20:48 Opening for the setting (`added-17`, authored)
+
+- 20:48 **Opening for the setting**
+  - 20:48 three settings
+  - 21:33 today
+  - 21:39 your turn
+  - 21:52 the model
+
+#### 21:59 The background (`added-18`, authored)
+
+- 21:59 **The background**
+  - 21:59 four things
+  - 22:23 the feeling word
+  - 22:30 your turn
+  - 22:44 the answer
+
+*Rules on the boards*
+
+- 22:23 The feeling word tells you how to speak.
+
+#### 22:52 Task verbs, then time (`added-19`, authored)
+
+- 22:52 **Task verbs, then time**
+  - 22:52 five verbs
+  - 23:20 the time
+  - 23:32 your turn
+  - 23:44 the answers
+
+*Rules on the boards*
+
+- 23:20 Plan your time. Leave enough time for the tasks that need more talk.
+
+#### 23:56 Why you've come (`added-20`, authored)
+
+- 23:56 **Why you've come**
+  - 23:56 three steps
+  - 24:31 just
+  - 24:39 your turn
+  - 24:55 the model
+
+#### 25:03 An open question first (`added-21`, authored)
+
+- 25:03 **An open question first**
+  - 25:03 open, then closed
+  - 25:24 no did
+  - 25:44 your turn
+  - 25:56 the answer
+
+#### 26:02 Empathy, then reassurance (`added-22`, authored)
+
+- 26:02 **Empathy, then reassurance**
+  - 26:02 six lines
+  - 26:29 three more
+  - 26:41 the order
+  - 26:48 your turn
+  - 27:02 the model
+
+*Rules on the boards*
+
+- 26:41 Empathy first. Then reassure.
+
+#### 27:10 Honest reassurance only (`added-23`, authored)
+
+- 27:10 **Honest reassurance only**
+  - 27:10 instead of
+  - 27:30 why
+  - 27:35 your turn
+  - 27:49 the model
+
+*Rules on the boards*
+
+- 27:30 You can't promise how it ends. You can promise what you'll do.
+
+#### 27:59 A short exchange (`added-24`, authored)
+
+- 27:59 **A short exchange**
+  - 27:59 the exchange
+  - 28:10 your turn
+
+#### 28:54 What the doctor thinks (`added-25`, authored)
+
+- 28:54 **What the doctor thinks**
+  - 28:54 three lines
+  - 29:36 they
+  - 29:43 your turn
+  - 30:00 the model
+
+#### 30:09 Explaining a procedure (`added-26`, authored)
+
+- 30:09 **Explaining a procedure**
+  - 30:09 four steps
+  - 30:47 theatre
+  - 30:54 your turn
+  - 31:04 the answer
+
+#### 31:13 When a relative insists (`added-27`, authored)
+
+- 31:13 **When a relative insists**
+  - 31:13 four steps
+  - 31:58 the order
+  - 32:04 your turn
+  - 32:14 the answer
+
+*Rules on the boards*
+
+- 31:58 Their feelings first. Then the but.
+
+#### 32:26 One reason, an offer (`added-28`, authored)
+
+- 32:26 **One reason, an offer**
+  - 32:26 instead of
+  - 32:48 do
+  - 32:58 your turn
+  - 33:10 the answer
+
+#### 33:18 Another short exchange (`added-29`, authored)
+
+- 33:18 **Another short exchange**
+  - 33:18 the exchange
+  - 33:30 your turn
+
+#### 34:17 Next steps (`added-30`, authored)
+
+- 34:17 **Next steps**
+  - 34:17 four lines
+  - 34:41 as soon as
+  - 34:53 your turn
+  - 35:03 the answers
+
+#### 35:12 Ending warmly (`added-31`, authored)
+
+- 35:12 **Ending warmly**
+  - 35:12 three lines
+  - 35:28 for
+  - 35:35 your turn
+  - 35:49 the model
+
+#### 35:55 A last exchange (`added-32`, authored)
+
+- 35:55 **A last exchange**
+  - 35:55 the exchange
+  - 36:05 your turn
+
+#### 36:51 Closing (`added-33`, closing)
+
+- 36:51 **Closing**
+  - 36:54 Recap
+  - 37:24 Practise
+
+*Rules on the boards*
+
+- 37:24 Practise: choose one nursing topic. Say one line of each kind aloud.
+
+### Links to other lessons
+
+- 5:15 refers to OET Speaking: Reading the Card (`speaking-02-reading-the-card`) (in `added-03_t1.s1.u7`)
+- 8:23 refers to OET Speaking: Starting the Role-Play (`speaking-03-starting`) (in `added-06_t1.s1.u1`)
+- 11:20 refers to OET Speaking: Explaining Clearly (`speaking-08-explaining`) (in `added-09_t1.s1.u1`)
+- 13:43 refers to OET Speaking: Showing Empathy and Reassuring (`speaking-12-empathy-and-reassurance`) (in `added-11_t1.s1.u1`)
+- 16:01 refers to OET Speaking: Persuading a Reluctant Patient (`speaking-07-persuading`) (in `added-13_t1.s1.u1`)
+- 18:35 refers to OET Speaking: Asking Questions (`speaking-04-asking-questions`) (in `added-15_t1.s1.u1`)
+- 31:13 refers to OET Speaking: When a Patient Is Angry or Upset (`speaking-13-angry-or-upset`) (in `added-27_t1.s1.u1`)
+- 35:12 refers to OET Speaking: Ending the Role-Play (`speaking-14-ending`) (in `added-31_t1.s1.u1`)
+
+
+<a id="nursing-02-whole-role-play"></a>
+
+## 2. OET Speaking for Nurses: A Whole Role-Play
+
+- Lesson ID and folder: `nursing-02-whole-role-play` (folder `nursing-02-whole-role-play`); course nursing, lesson 2; length 44:54; bundle format 1.24
+- Status: approved by siavash, 2026-12-02 22:47
+- Description: Do a whole OET role-play for nurses, from the card to the end. Read the card, build each stage with what the Speaking course taught you, then do two whole role-plays yourself.
+- Original session: none (a lesson with no recording and no deck, ADR 047)
+  - An authored lesson (ADR 047, no recorded source) on the owner's walk-through method, the second of the Nursing profession course, OET for Nurses (issue #274), built to the owner's rule that a Speaking lesson teaches language first, in everyday spoken English (ADR 057): both cards of our set oa-ss-nur-0008, card 1 read with his method, then built stage by stage with the student speaking at every step, each stage naming the Speaking lesson that taught it, then card 1 whole (the model, then the student's turn) and card 2 whole; its closing points to the set's practice page. Every exam fact comes from docs/speaking-facts.md. Its id's number is its place in the course (AGENTS.md 10b).
+- Parts: Read the first card; Start and history; Explain the sprain; The X-ray; Self-care and work; End, whole card; The second card
+
+### Sections
+
+#### 0:00 Introduction (`page-100`, intro)
+
+- 0:00 **Title board**
+  - 0:00 the lesson title, then what the lesson is about
+- 0:55 **Contents board**
+  - 0:57 each category, revealed as it is named
+
+#### 1:55 The first card (`added-01`, authored)
+
+- 1:55 **The first card**
+  - 1:55 the card
+  - 2:43 the order
+
+*Rules on the boards*
+
+- 2:43 Read in this order: the setting. Do I know the patient? The patient's feelings. Then the tasks by stage.
+
+#### 2:55 Do I know her? (`added-02`, authored)
+
+- 2:55 **Do I know her?**
+  - 2:55 met or not
+  - 3:21 no name
+  - 3:27 your turn
+  - 3:39 the answer
+
+*Rules on the boards*
+
+- 3:21 Check who she is, and use her name only if she gives it.
+
+#### 3:50 Her feelings (`added-03`, authored)
+
+- 3:50 **Her feelings**
+  - 3:50 what the words tell you
+  - 4:24 expectations
+  - 4:30 your turn
+  - 4:42 the answers
+
+*Rules on the boards*
+
+- 4:24 She may want an X-ray. The doctor says she doesn't need one. Plan time to explain this to her.
+
+#### 5:01 The five tasks (`added-04`, authored)
+
+- 5:01 **The five tasks**
+  - 5:01 the tasks
+  - 5:44 the brackets
+
+*Rules on the boards*
+
+- 5:44 The brackets give you extra information and ideas. Use them, in plain words for the patient.
+
+#### 5:52 A plan by stage (`added-05`, authored)
+
+- 5:52 **A plan by stage**
+  - 5:52 the plan
+  - 6:31 three minutes
+  - 6:36 your turn
+  - 6:48 the answer
+
+*Rules on the boards*
+
+- 6:31 You have three minutes to prepare. Make notes on the card, and plan your time.
+
+#### 6:56 Start the talk (`added-06`, authored)
+
+- 6:56 **Start the talk**
+  - 6:56 the start
+  - 7:17 your turn
+  - 7:28 the model
+
+*Rules on the boards*
+
+- 6:59 You haven't met: introduce yourself, and check who she is.
+
+#### 7:37 The wait, the reason (`added-07`, authored)
+
+- 7:37 **The wait, the reason**
+  - 7:37 three moves
+  - 8:08 your turn
+  - 8:29 the model
+
+#### 8:48 Her work (`added-08`, authored)
+
+- 8:48 **Her work**
+  - 8:48 work questions
+  - 9:31 your turn
+  - 9:57 the model
+
+#### 10:11 Words for a sprain (`added-09`, authored)
+
+- 10:11 **Words for a sprain**
+  - 10:11 the words
+  - 10:45 your turn
+  - 10:57 the answers
+
+#### 11:08 Pain relief so far (`added-10`, authored)
+
+- 11:08 **Pain relief so far**
+  - 11:08 ask about pain relief
+  - 11:34 her pain first
+  - 11:40 your turn
+  - 12:07 the model
+
+*Rules on the boards*
+
+- 11:34 If she says it hurts, say sorry first: I'm sorry it's so sore.
+
+#### 12:30 What a sprain is (`added-11`, authored)
+
+- 12:30 **What a sprain is**
+  - 12:30 plain words
+  - 13:03 your turn
+  - 13:29 the model
+
+#### 13:47 Why no X-ray (`added-12`, authored)
+
+- 13:47 **Why no X-ray**
+  - 13:47 the reasons
+  - 14:29 the doctor checked
+  - 14:40 your turn
+  - 14:52 the answers
+
+*Rules on the boards*
+
+- 14:29 Start with what the doctor did: The doctor checked for the signs of a break.
+
+#### 15:07 Her frustration (`added-13`, authored)
+
+- 15:07 **Her frustration**
+  - 15:07 three moves
+  - 15:45 no promises
+  - 15:53 your turn
+  - 16:20 the model
+
+*Rules on the boards*
+
+- 15:45 Don't promise it isn't broken. Give the doctor's reasons.
+
+#### 16:37 Pressing on it (`added-14`, authored)
+
+- 16:37 **Pressing on it**
+  - 16:37 the exchange
+  - 16:52 your turn
+  - 17:28 she accepts
+
+*Rules on the boards*
+
+- 17:28 Now she knows she can come back. She's ready for the advice.
+
+#### 17:34 The first days (`added-15`, authored)
+
+- 17:34 **The first days**
+  - 17:34 self-care
+  - 18:11 the towel
+  - 18:15 your turn
+  - 18:34 the model
+
+*Rules on the boards*
+
+- 18:11 Wrapped in a towel: never put ice straight on the skin.
+
+#### 18:52 Words for pain relief (`added-16`, authored)
+
+- 18:52 **Words for pain relief**
+  - 18:52 the words
+  - 19:19 your turn
+  - 19:30 the answers
+
+#### 19:46 Work and the ankle (`added-17`, authored)
+
+- 19:46 **Work and the ankle**
+  - 19:46 at work
+  - 20:14 raise
+  - 20:25 your turn: the mistake
+  - 20:36 the answer
+  - 20:41 your turn: her work
+  - 21:02 the model
+
+*Rules on the boards*
+
+- 20:14 Raise means lift something up: raise your ankle. Rise means go up by itself: the sun rises.
+
+#### 21:15 Recovery (`added-18`, authored)
+
+- 21:15 **Recovery**
+  - 21:15 recovery
+  - 21:47 your turn
+  - 21:58 the answers
+
+#### 22:08 When to get help (`added-19`, authored)
+
+- 22:08 **When to get help**
+  - 22:08 getting help
+  - 22:33 questions
+  - 22:37 your turn
+  - 22:54 the model
+
+*Rules on the boards*
+
+- 22:33 Then ask: Is there anything else you'd like to ask?
+
+#### 23:11 Card one, whole (`added-20`, authored)
+
+- 23:11 **Card one, whole**
+  - 23:11 the stages
+  - 26:57 what you heard
+
+*Rules on the boards*
+
+- 26:57 Every stage used something you learnt in this course. The nurse led, and listened.
+
+#### 27:12 Your turn: card one (`added-21`, authored)
+
+- 27:12 **Your turn: card one**
+  - 27:12 remember
+  - 27:32 gap 1
+  - 27:50 gap 2
+  - 28:12 gap 3
+  - 28:31 gap 4
+  - 28:48 gap 5
+  - 29:13 gap 6
+  - 29:49 gap 7
+  - 30:15 gap 8
+  - 30:40 gap 9
+  - 31:05 gap 10
+  - 31:25 gap 11
+  - 31:43 gap 12
+  - 32:03 gap 13
+  - 32:42 gap 14
+  - 32:57 check
+
+*Rules on the boards*
+
+- 32:57 How did it go? Check each stage. You don't have to cover every task on the card.
+
+#### 33:08 The second card (`added-22`, authored)
+
+- 33:08 **The second card**
+  - 33:08 the card
+  - 33:53 your turn
+  - 34:05 the answer
+
+#### 34:17 Reading card two (`added-23`, authored)
+
+- 34:17 **Reading card two**
+  - 34:17 the four steps
+  - 34:44 your turn
+  - 34:56 the answer
+
+#### 35:06 Card two tasks (`added-24`, authored)
+
+- 35:06 **Card two tasks**
+  - 35:06 the tasks
+  - 35:51 his anger
+
+*Rules on the boards*
+
+- 35:51 Task three: acknowledge his anger first, then correct the wrong idea gently.
+
+#### 36:02 Words for card two (`added-25`, authored)
+
+- 36:02 **Words for card two**
+  - 36:02 the words
+  - 36:36 your turn
+  - 36:48 the answers
+
+#### 36:59 Card two plan (`added-26`, authored)
+
+- 36:59 **Card two plan**
+  - 36:59 a key line each
+  - 37:40 your turn
+  - 38:05 the model
+
+#### 38:20 Your turn: card two (`added-27`, authored)
+
+- 38:20 **Your turn: card two**
+  - 38:20 remember
+  - 38:43 gap 1
+  - 39:00 gap 2
+  - 39:20 gap 3
+  - 39:38 gap 4
+  - 40:06 gap 5
+  - 40:33 gap 6
+  - 40:59 gap 7
+  - 41:24 gap 8
+  - 41:54 gap 9
+  - 42:18 gap 10
+  - 42:45 gap 11
+  - 43:01 check
+
+*Rules on the boards*
+
+- 43:01 How did it go? Check each stage. Did he agree to the plan?
+
+#### 43:12 What made it work (`added-28`, authored)
+
+- 43:12 **What made it work**
+  - 43:12 the criteria
+  - 43:55 mistakes
+
+*Rules on the boards*
+
+- 43:55 Assessors do not count every small mistake.
+
+#### 44:10 Closing (`added-29`, closing)
+
+- 44:10 **Closing**
+  - 44:12 Recap
+  - 44:37 Practise
+
+### Links to other lessons
+
+- 1:55 refers to OET Speaking: Reading the Card (`speaking-02-reading-the-card`) (in `added-01_t1.s1.u1`)
+- 2:55 refers to OET Speaking: Starting the Role-Play (`speaking-03-starting`) (in `added-02_t1.s1.u1`)
+- 7:37 refers to OET Speaking: Explaining Clearly (`speaking-08-explaining`) (in `added-07_t1.s1.u1`)
+- 9:17 refers to OET Speaking: Asking Questions (`speaking-04-asking-questions`) (in `added-08_t1.s1.u5`)
+- 19:46 refers to OET Speaking: Giving Advice (`speaking-09-giving-advice`) (in `added-17_t1.s1.u1`)
+- 22:08 refers to OET Speaking: Ending the Role-Play (`speaking-14-ending`) (in `added-19_t1.s1.u1`)
+
+
+<a id="nursing-03-isbar-letter"></a>
+
+## 3. OET Writing for Nurses: ISBAR and the Case Notes
+
+- Lesson ID and folder: `nursing-03-isbar-letter` (folder `nursing-03-isbar-letter`); course nursing, lesson 3; length 36:03; bundle format 1.23
+- Status: approved by siavash, 2026-12-02 22:47
+- Description: Plan a nurse's letter with ISBAR. Sort a whole set of case notes into I, S, B, A and R, and keep only what the reader needs. Then write with time markers, the right tense and the passive, and put urgent news first. Last, check the greeting, the request, the ending and the six criteria.
+- Original session: none (a lesson with no recording and no deck, ADR 047)
+  - The third lesson of the Nursing profession course, OET for Nurses (issue #274), adapted from the owner's recorded Writing Nursing session with no slide copied (ADR 047): his review of ISBAR and its benefits, the whole case notes of our set oa-ws-nur-0008 sorted into I-S-B-A-R and into what the reader needs and what it does not, the urgent request first on the lesson's own short three-line case, the greeting and the ending that go together, and the assessment criteria as a checklist. Every exam fact comes from docs/writing-facts.md. Its id's number is its place in the course (AGENTS.md 10b).
+- Parts: Nurses' letters; ISBAR, letter by letter; Sort the case notes; Write the paragraphs; Top, request, ending; Check and words
+
+### Sections
+
+#### 0:00 Introduction (`page-100`, intro)
+
+- 0:00 **Title board**
+  - 0:00 the lesson title, then what the lesson is about
+- 1:22 **Contents board**
+  - 1:24 each category, revealed as it is named
+
+#### 2:08 Letters nurses write (`added-01`, authored)
+
+- 2:08 **Letters nurses write**
+  - 2:08 four kinds
+
+#### 3:06 Who reads them (`added-02`, authored)
+
+- 3:06 **Who reads them**
+  - 3:06 the readers
+  - 3:40 a health visitor
+  - 3:47 your turn
+  - 4:00 the answer
+
+#### 4:07 The paper, in brief (`added-03`, authored)
+
+- 4:07 **The paper, in brief**
+  - 4:07 five, forty, the length
+  - 4:31 the five minutes
+  - 4:45 then plan
+
+#### 4:50 What ISBAR is (`added-04`, authored)
+
+- 4:50 **What ISBAR is**
+  - 4:50 five letters
+  - 5:23 a way to plan
+  - 5:53 your turn
+  - 6:03 the answer
+
+*Rules on the boards*
+
+- 5:23 ISBAR is a way to plan. OET marks your letter on six criteria.
+
+#### 6:10 I: Identify (`added-05`, authored)
+
+- 6:10 **I: Identify**
+  - 6:10 three things
+  - 6:42 an example
+  - 6:49 your turn
+  - 7:05 the answer
+
+#### 7:13 S: Situation (`added-06`, authored)
+
+- 7:13 **S: Situation**
+  - 7:13 what is happening now
+  - 7:35 an example
+  - 7:47 observations
+
+#### 7:58 B: Background (`added-07`, authored)
+
+- 7:58 **B: Background**
+  - 7:58 keep or leave out
+  - 8:36 facts
+  - 8:48 the real work
+  - 8:55 your turn
+  - 9:05 the answer
+
+#### 9:10 A: Assessment (`added-08`, authored)
+
+- 9:10 **A: Assessment**
+  - 9:10 a diagnosis, an assessment
+  - 9:35 a question mark
+  - 9:46 your turn
+  - 9:56 the answer
+
+#### 10:03 R: Request (`added-09`, authored)
+
+- 10:03 **R: Request**
+  - 10:03 a clear request
+  - 10:24 the task
+
+#### 10:34 Why ISBAR helps (`added-10`, authored)
+
+- 10:34 **Why ISBAR helps**
+  - 10:34 four reasons
+  - 11:07 a test
+
+#### 11:16 Task and reader (`added-11`, authored)
+
+- 11:16 **Task and reader**
+  - 11:16 Mrs Pickering's task
+  - 11:35 who am I
+  - 11:43 who reads it
+  - 12:07 does she know her
+  - 12:17 your turn
+  - 12:31 the answer
+
+#### 12:54 Details and background (`added-12`, authored)
+
+- 12:54 **Details and background**
+  - 12:54 her details
+  - 13:08 name and date of birth
+  - 13:15 the address
+  - 13:23 the dates
+  - 13:39 her husband
+  - 13:55 your turn
+  - 14:07 the answer
+
+#### 14:20 History and medicines (`added-13`, authored)
+
+- 14:20 **History and medicines**
+  - 14:20 her history
+  - 14:28 first baby
+  - 14:45 the rest
+  - 14:54 your turn
+  - 15:03 the answer
+
+#### 15:12 The birth (`added-14`, authored)
+
+- 15:12 **The birth**
+  - 15:12 the birth
+  - 15:34 the bleeding
+  - 15:37 your turn
+  - 15:48 the answer
+  - 16:05 the details
+
+#### 16:13 3 November (`added-15`, authored)
+
+- 16:13 **3 November**
+  - 16:13 the third of November
+  - 16:22 the anaemia
+  - 16:39 iron tablets
+  - 16:51 your turn
+  - 17:02 the answer
+  - 17:15 tearful
+  - 17:22 urine
+
+#### 17:25 4 November (`added-16`, authored)
+
+- 17:25 **4 November**
+  - 17:25 the fourth of November
+  - 17:37 the nipple
+  - 17:47 her mood
+  - 17:56 mood assessed
+  - 18:04 your turn
+  - 18:14 the answer
+  - 18:45 the registrar
+  - 19:04 dizziness gone
+
+#### 19:06 5 November (`added-17`, authored)
+
+- 19:06 **5 November**
+  - 19:06 today
+  - 19:22 normal checks
+  - 19:38 calmer
+  - 19:47 your turn
+  - 19:59 the answer
+  - 20:20 the baby's weight
+
+#### 20:29 Discharge plan (`added-18`, authored)
+
+- 20:29 **Discharge plan**
+  - 20:29 the plan
+  - 20:37 iron and the blood test
+  - 20:49 the midwife
+  - 20:59 pain and contraception
+  - 21:04 your turn
+  - 21:14 the answer
+
+#### 21:31 Sorted into ISBAR (`added-19`, authored)
+
+- 21:31 **Sorted into ISBAR**
+  - 21:31 the plan
+  - 22:17 your turn
+  - 22:37 the answer
+
+#### 22:49 A time marker first (`added-20`, authored)
+
+- 22:49 **A time marker first**
+  - 22:49 three times
+  - 23:36 your turn
+  - 23:48 the answer
+
+#### 23:57 Active or passive (`added-21`, authored)
+
+- 23:57 **Active or passive**
+  - 23:57 two ways
+  - 24:17 more passives
+  - 24:31 your turn
+  - 24:41 the answer
+
+#### 24:50 One idea per sentence (`added-22`, authored)
+
+- 24:50 **One idea per sentence**
+  - 24:50 one idea
+  - 25:31 your turn
+  - 25:43 the answer
+
+#### 25:50 Your S paragraph (`added-23`, authored)
+
+- 25:50 **Your S paragraph**
+  - 25:50 today's notes
+  - 26:19 her mood
+  - 26:30 sleep
+  - 26:38 the baby
+
+#### 26:50 When it is urgent (`added-24`, authored)
+
+- 26:50 **When it is urgent**
+  - 26:50 Mr Daniels
+  - 27:28 the order
+  - 27:41 your turn
+  - 27:52 the answer
+
+*Rules on the boards*
+
+- 27:28 Urgent: first, what you ask and what is happening now. Then the background, briefly. Then the details of the request.
+
+#### 28:09 The letter's top (`added-25`, authored)
+
+- 28:09 **The letter's top**
+  - 28:09 the top
+  - 28:36 no full stop
+  - 28:49 your turn
+  - 29:01 the answer
+
+#### 29:05 Greetings and endings (`added-26`, authored)
+
+- 29:05 **Greetings and endings**
+  - 29:05 two pairs
+  - 29:34 the mistake
+  - 29:45 your turn
+  - 29:56 the answer
+
+*Wrong sentences corrected*
+
+- 29:34 Dear Doctor … Yours sincerely
+
+#### 30:02 The request (`added-27`, authored)
+
+- 30:02 **The request**
+  - 30:02 three openings
+  - 30:20 suspect
+  - 30:29 your turn
+  - 30:39 the answer
+
+#### 30:52 Sign with your role (`added-28`, authored)
+
+- 30:52 **Sign with your role**
+  - 30:52 the close
+  - 31:14 another role
+  - 31:18 your turn
+  - 31:28 the answer
+
+#### 31:34 Check the criteria (`added-29`, authored)
+
+- 31:34 **Check the criteria**
+  - 31:34 five questions
+  - 32:10 purpose
+  - 32:21 the length
+  - 32:34 your turn
+  - 32:44 the answer
+
+#### 32:52 People and medicines (`added-30`, authored)
+
+- 32:52 **People and medicines**
+  - 32:52 the words
+  - 33:36 your turn
+  - 33:47 the answer
+
+#### 33:57 Signs and care words (`added-31`, authored)
+
+- 33:57 **Signs and care words**
+  - 33:57 the words
+  - 34:34 more words
+  - 34:55 your turn
+  - 35:06 the answer
+
+#### 35:13 Closing (`added-32`, closing)
+
+- 35:13 **Closing**
+  - 35:15 Recap
+  - 35:39 Practise
+
+*Rules on the boards*
+
+- 35:39 Practise: write Mrs Pickering's whole letter, using your ISBAR plan. Then check it against the six criteria.
+
+### Vocabulary
+
+First moment each word is taught. Word-bank items carry their `lx:` ID; their meanings stay in the exercises repository.
+
+- 11:55 new-birth visit
+- 16:25 anaemia
+- 18:26 baby blues
+- 18:49 birth reflections service
+- 19:25 lochia
+
+### Links to other lessons
+
+- 0:17 refers to OET Writing: Organising the Letter (`writing-07-organisation`) (in `page-100_t1.s1.u2`)
+- 2:56 refers to OET Writing: Overview (`writing-01-overview`) (in `added-01_t1.s1.u7`)
+- 4:38 refers to OET Writing: Reading the Task and the Case Notes (`writing-08-reading-the-task`) (in `added-03_t1.s1.u7`)
+- 5:23 refers to OET Writing: Assessment Criteria (`writing-02-assessment-criteria`) (in `added-04_t1.s1.u7`)
+- 6:32 refers to OET Writing: The Opening Paragraph (`writing-04-introduction`) (in `added-05_t1.s1.u4`)
+- 23:19 refers to OET Writing: Information Flow (`writing-05-information-flow`) (in `added-20_t1.s1.u5`)
+- 23:19 refers to Grammar for OET: Verb Tenses (`grammar-01-verb-tenses`) (in `added-20_t1.s1.u5`)
+- 24:17 refers to Grammar for OET: Verb Use (`grammar-02-verb-use`) (in `added-21_t1.s1.u4`)
+- 25:04 refers to OET Writing: Word Order (`writing-06-word-order`) (in `added-22_t1.s1.u4`)
+- 28:09 refers to OET Writing: Letter Structure (`writing-03-letter-structure`) (in `added-25_t1.s1.u1`)
+- 32:05 refers to Grammar for OET: Punctuation (`grammar-07-punctuation`) (in `added-29_t1.s1.u6`)
+
+
+<a id="nursing-04-referral-letter"></a>
+
+## 4. OET Writing for Nurses: A Referral Letter
+
+- Lesson ID and folder: `nursing-04-referral-letter` (folder `nursing-04-referral-letter`); course nursing, lesson 4; length 39:46; bundle format 1.23
+- Status: approved by siavash, 2026-12-02 22:47
+- Description: Write a whole referral letter, slowly, step by step. Read the task, choose the notes a new reader needs, and plan the paragraphs. Then write each part yourself before you see the model, and check the length, the tone and the short forms.
+- Original session: none (a lesson with no recording and no deck, ADR 047)
+  - An authored lesson (ADR 047, no recorded source), the fourth of the Nursing profession course, OET for Nurses (issue #274): a whole referral letter written slowly, word by word, from the task, the notes a new reader needs and the paragraph plan to each part, written by the student before the model, the whole letter on one board, and a final check, each step naming the Writing lesson that taught it; the case notes are our own set oa-ws-nur-0005, shown whole in the lesson. Every exam fact comes from docs/writing-facts.md. Its id's number is its place in the course (AGENTS.md 10b).
+- Parts: Read the task; Select the notes; Plan the paragraphs; The opening; The body; The whole letter
+
+### Sections
+
+#### 0:00 Introduction (`page-100`, intro)
+
+- 0:00 **Title board**
+  - 0:00 the lesson title, then what the lesson is about
+- 1:03 **Contents board**
+  - 1:05 each category, revealed as it is named
+
+#### 1:49 The Writing Task (`added-01`, authored)
+
+- 1:49 **The Writing Task**
+  - 1:49 the task
+  - 2:15 who am I
+  - 2:28 who is my reader
+  - 2:34 the word
+  - 2:50 does she know her
+  - 3:05 your turn
+  - 3:23 the answer
+
+#### 3:41 A new reader (`added-02`, authored)
+
+- 3:41 **A new reader**
+  - 3:41 what she needs
+  - 4:07 not everything
+  - 4:16 your turn
+  - 4:30 the answer
+
+*Rules on the boards*
+
+- 4:07 A new reader needs more background, but not everything.
+
+#### 4:38 Her background (`added-03`, authored)
+
+- 4:38 **Her background**
+  - 4:38 her background
+  - 4:56 her date of birth
+  - 5:04 the address
+  - 5:09 her life at home
+  - 5:27 your turn
+  - 5:40 the answer
+
+#### 5:55 History and medicines (`added-04`, authored)
+
+- 5:55 **History and medicines**
+  - 5:55 her history
+  - 6:05 the old problems
+  - 6:15 your turn
+  - 6:28 the answer
+  - 6:44 the allergy
+  - 6:57 the medicines
+
+#### 7:11 The first visits (`added-05`, authored)
+
+- 7:11 **The first visits**
+  - 7:11 the visits
+  - 7:23 the injury
+  - 7:36 the word
+  - 7:51 her skin
+  - 8:00 the first treatment
+  - 8:10 the dressing
+  - 8:27 the flap
+  - 8:41 the old sizes
+  - 8:48 the swelling
+  - 8:56 the word
+  - 9:12 your turn
+  - 9:29 the answer
+
+#### 9:42 The wound today (`added-06`, authored)
+
+- 9:42 **The wound today**
+  - 9:42 today
+  - 9:54 the results
+  - 10:14 the wound
+  - 10:36 two words
+  - 11:02 a third word
+  - 11:17 more often, more swelling
+  - 11:29 your turn
+  - 11:43 the answer
+
+#### 11:56 The rest of today (`added-07`, authored)
+
+- 11:56 **The rest of today**
+  - 11:56 today
+  - 11:58 the pressure index
+  - 12:26 your turn, the assessment
+  - 12:43 the answer, the assessment
+  - 12:57 your turn, her view
+  - 13:13 the answer, her view
+  - 13:28 the flu vaccine
+
+#### 13:35 The plan (`added-08`, authored)
+
+- 13:35 **The plan**
+  - 13:35 the plan
+  - 13:41 your turn
+  - 13:52 the answer
+  - 14:03 the dressing continues
+  - 14:16 the bone scan
+
+#### 14:24 One theme a paragraph (`added-09`, authored)
+
+- 14:24 **One theme a paragraph**
+  - 14:24 one theme
+  - 14:51 three to five
+  - 14:57 today first
+
+*Rules on the boards*
+
+- 14:51 Most letters have three to five paragraphs. There is no fixed number.
+
+#### 15:12 This letter's plan (`added-10`, authored)
+
+- 15:12 **This letter's plan**
+  - 15:12 your turn
+  - 15:17 the task
+  - 15:31 the plan
+
+#### 15:52 Top of the letter (`added-11`, authored)
+
+- 15:52 **Top of the letter**
+  - 15:52 the top
+  - 16:02 the address
+  - 16:12 copied exactly
+  - 16:26 your turn, the dates
+  - 16:46 the date
+  - 16:59 your turn, the greeting
+  - 17:16 the greeting
+  - 17:27 only a job title
+  - 17:40 the Re line
+  - 17:54 the date of birth
+
+#### 18:00 The first sentence (`added-12`, authored)
+
+- 18:00 **The first sentence**
+  - 18:00 the paper beside the opening
+  - 18:12 your turn
+  - 18:27 the frame
+  - 18:39 her age
+  - 18:48 what you ask
+  - 19:03 how soon
+  - 19:18 no learnt phrase
+
+*Rules on the boards*
+
+- 19:18 Build it from this paper. A sentence learnt by heart does not fit every letter.
+
+#### 19:26 The injury (`added-13`, authored)
+
+- 19:26 **The injury**
+  - 19:26 the paper beside paragraph 2
+  - 19:50 your turn, the injury
+  - 20:07 the time first
+  - 20:26 the subject and the verb
+  - 20:40 check yours
+  - 20:53 your turn, the flap and the wound
+  - 21:13 the flap
+  - 21:39 the wound
+  - 21:58 check yours
+
+#### 22:12 The wound bed (`added-14`, authored)
+
+- 22:12 **The wound bed**
+  - 22:12 the paper beside paragraph 2
+  - 22:19 your turn, the slough
+  - 22:34 the slough
+  - 22:52 check yours
+  - 23:02 your turn, the exudate
+  - 23:19 two facts
+  - 23:42 check yours
+  - 23:53 your turn, the redness
+  - 24:08 only what the notes say
+  - 24:21 check yours
+
+#### 24:36 Steroids and oedema (`added-15`, authored)
+
+- 24:36 **Steroids and oedema**
+  - 24:36 the paper beside paragraph 3
+  - 24:42 your turn, the steroid
+  - 24:59 the subject and the verb
+  - 25:15 the details
+  - 25:27 check yours
+  - 25:46 your turn, the swelling
+  - 26:07 the subject
+  - 26:26 now
+  - 26:39 check yours
+
+#### 26:53 Results and healing (`added-16`, authored)
+
+- 26:53 **Results and healing**
+  - 26:53 the paper beside paragraph 3
+  - 26:58 your turn, the results
+  - 27:16 the results
+  - 27:34 check yours
+  - 27:45 your turn, the assessment
+  - 28:06 may be delayed
+  - 28:17 pointing back
+  - 28:35 check yours
+
+#### 28:46 Skin and dressing (`added-17`, authored)
+
+- 28:46 **Skin and dressing**
+  - 28:46 the paper beside paragraph 4
+  - 28:54 your turn, skin and tape
+  - 29:13 two facts
+  - 29:26 check yours
+  - 29:43 your turn, the bandage
+  - 29:59 the bandage
+  - 30:09 no linking word
+
+#### 30:25 Dressings and compression (`added-18`, authored)
+
+- 30:25 **Dressings and compression**
+  - 30:25 the paper beside paragraph 4
+  - 30:31 your turn, the changes
+  - 30:52 the passive
+  - 31:13 check yours
+  - 31:21 your turn, her view
+  - 31:40 although
+  - 32:01 will and if
+  - 32:25 check yours
+  - 32:35 why her view
+
+#### 32:46 What you ask (`added-19`, authored)
+
+- 32:46 **What you ask**
+  - 32:46 the paper beside paragraph 5
+  - 32:56 your turn, the index
+  - 33:12 the index
+  - 33:34 why here
+  - 33:43 check yours
+  - 33:49 your turn, the request
+  - 34:04 asking, not telling
+  - 34:16 compression
+  - 34:31 check yours
+  - 34:45 the close
+
+#### 35:06 The whole letter (`added-20`, authored)
+
+- 35:06 **The whole letter**
+  - 35:06 the letter
+  - 35:59 the close
+
+#### 36:19 Check the length (`added-21`, authored)
+
+- 36:19 **Check the length**
+  - 36:19 the count
+  - 36:35 your turn
+  - 36:49 the answer
+
+*Rules on the boards*
+
+- 37:04 A much longer letter usually has information the reader does not need, or poor organisation.
+
+#### 37:18 Check the tone (`added-22`, authored)
+
+- 37:18 **Check the tone**
+  - 37:18 three checks
+  - 37:42 your turn
+  - 38:02 the answer
+
+#### 38:17 Check the short forms (`added-23`, authored)
+
+- 38:17 **Check the short forms**
+  - 38:17 in full
+  - 38:33 keep the units
+  - 38:42 your turn
+  - 38:54 the answer
+
+*Rules on the boards*
+
+- 38:33 Units stay short: mg, cm, %.
+
+#### 39:06 Closing (`added-24`, closing)
+
+- 39:06 **Closing**
+  - 39:10 Recap
+  - 39:30 Next
+
+*Rules on the boards*
+
+- 39:30 Next: A Discharge Letter, to a reader who knows the patient.
+
+### Vocabulary
+
+First moment each word is taught. Word-bank items carry their `lx:` ID; their meanings stay in the exercises repository.
+
+- 2:34 tissue viability nurse
+- 7:36 pretibial
+- 8:56 pitting oedema
+- 10:36 slough
+- 10:48 exudate
+- 11:02 macerated
+- 12:09 ankle-brachial pressure index
+
+### Links to other lessons
+
+- 2:03 refers to OET Writing: Reading the Task and the Case Notes (`writing-08-reading-the-task`) (in `added-01_t1.s1.u2`)
+- 4:38 refers to OET Writing: Information Flow (`writing-05-information-flow`) (in `added-03_t1.s1.u1`)
+- 14:24 refers to OET Writing: Organising the Letter (`writing-07-organisation`) (in `added-09_t1.s1.u1`)
+- 15:52 refers to OET Writing: Letter Structure (`writing-03-letter-structure`) (in `added-11_t1.s1.u1`)
+- 18:00 refers to OET Writing: The Opening Paragraph (`writing-04-introduction`) (in `added-12_t1.s1.u1`)
+- 20:07 refers to OET Writing: Word Order (`writing-06-word-order`) (in `added-13_t1.s2.u1`)
+- 21:39 refers to Grammar for OET: Punctuation (`grammar-07-punctuation`) (in `added-13_t1.s7.u1`)
+- 24:59 refers to Grammar for OET: Verb Tenses (`grammar-01-verb-tenses`) (in `added-15_t1.s2.u1`)
+- 26:07 refers to Grammar for OET: Relative Clauses and Participle Clauses (`grammar-06-clause`) (in `added-15_t1.s6.u1`)
+- 32:01 refers to Grammar for OET: Complex sentences (`grammar-05-complex-compound`) (in `added-18_t1.s6.u1`)
+
+
+<a id="nursing-05-discharge-letter"></a>
+
+## 5. OET Writing for Nurses: A Discharge Letter
+
+- Lesson ID and folder: `nursing-05-discharge-letter` (folder `nursing-05-discharge-letter`); course nursing, lesson 5; length 32:40; bundle format 1.23
+- Status: approved by siavash, 2026-12-02 22:47
+- Description: Write a whole discharge letter, a little faster, to a school nurse who has never met the patient. Keep what she needs, plan four paragraphs, and write each part yourself before you see the model. Then check the letter.
+- Original session: none (a lesson with no recording and no deck, ADR 047)
+  - An authored lesson (ADR 047, no recorded source), the fifth and last of the Nursing profession course, OET for Nurses (issue #274): a whole discharge letter in the same steps a little faster, with what is new here: a reader who knows the patient, the care that goes on at home and the changes to the medicines, written by the student before the model, the whole letter on one board, and a final check; the case notes are our own set oa-ws-nur-0004, shown whole in the lesson. Every exam fact comes from docs/writing-facts.md. Its id's number is its place in the course (AGENTS.md 10b).
+- Parts: Read the task; Select the notes; Plan the paragraphs; The opening; The body; The requests; The whole letter
+
+### Sections
+
+#### 0:00 Introduction (`page-100`, intro)
+
+- 0:00 **Title board**
+  - 0:00 the lesson title, then what the lesson is about
+- 1:15 **Contents board**
+  - 1:17 each category, revealed as it is named
+
+#### 2:02 Task and reader (`added-01`, authored)
+
+- 2:02 **Task and reader**
+  - 2:02 Freya's task
+  - 2:49 who am I
+  - 2:55 who is my reader
+  - 3:01 does she know her
+  - 3:21 your turn
+  - 3:31 what do I ask
+  - 3:51 how urgent is it
+  - 4:14 today's date
+
+#### 4:21 A different reader (`added-02`, authored)
+
+- 4:21 **A different reader**
+  - 4:21 two readers
+  - 4:52 your turn
+  - 5:02 the answer
+
+#### 5:19 Her background (`added-03`, authored)
+
+- 5:19 **Her background**
+  - 5:19 her background
+  - 5:37 her family
+  - 5:45 Year 4
+  - 5:54 your turn
+  - 6:04 the answer
+  - 6:20 the club
+  - 6:27 gymnastics
+  - 6:41 old problems
+  - 6:47 no allergies before
+  - 7:00 the rest
+
+#### 7:11 Her medicines (`added-04`, authored)
+
+- 7:11 **Her medicines**
+  - 7:11 her medicines
+  - 7:20 the auto-injector
+  - 7:46 the second pen
+  - 8:01 cetirizine
+  - 8:10 your turn
+  - 8:20 the answer
+
+#### 8:26 What happened (`added-05`, authored)
+
+- 8:26 **What happened**
+  - 8:26 what happened
+  - 8:33 the party
+  - 8:42 what she ate
+  - 8:51 the signs
+  - 9:08 adrenaline
+  - 9:30 your turn
+  - 9:43 the answer
+
+#### 9:53 On the ward (`added-06`, authored)
+
+- 9:53 **On the ward**
+  - 9:53 on the ward
+  - 10:00 the ward routine
+  - 10:11 a second reaction
+  - 10:30 a longer stay
+  - 10:37 her mother learnt
+  - 10:52 your turn
+  - 11:02 the answer
+
+#### 11:11 Today, before home (`added-07`, authored)
+
+- 11:11 **Today, before home**
+  - 11:11 today
+  - 11:22 well today
+  - 11:35 the foods
+  - 11:56 not yet tested
+  - 12:11 the action plan
+  - 12:22 your turn
+  - 12:35 the blood test
+  - 12:45 two pens
+  - 12:50 the expiry date
+
+#### 13:00 The discharge plan (`added-08`, authored)
+
+- 13:00 **The discharge plan**
+  - 13:00 the discharge plan
+  - 13:05 home today
+  - 13:15 back to school
+  - 13:23 the clinic
+  - 13:31 your turn
+  - 13:41 the answer
+  - 13:52 the requests
+
+#### 14:04 The paragraph plan (`added-09`, authored)
+
+- 14:04 **The paragraph plan**
+  - 14:04 four paragraphs
+
+#### 14:42 Why this order (`added-10`, authored)
+
+- 14:42 **Why this order**
+  - 14:42 first, then, last
+  - 15:02 the care paragraph
+
+#### 15:13 Address and date (`added-11`, authored)
+
+- 15:13 **Address and date**
+  - 15:13 the frame
+  - 15:29 the address
+  - 15:43 the date
+
+#### 15:55 Greeting and Re line (`added-12`, authored)
+
+- 15:55 **Greeting and Re line**
+  - 15:55 the greeting
+  - 16:22 the Re line
+  - 16:32 her date of birth
+  - 16:39 your turn
+  - 16:49 the answer
+
+#### 16:59 The opening sentence (`added-13`, authored)
+
+- 16:59 **The opening sentence**
+  - 16:59 the opening sentence
+  - 17:30 her name
+  - 17:39 who she is
+  - 17:49 two days ago
+  - 17:57 the diagnosis
+  - 18:10 home today
+
+#### 18:17 The purpose sentence (`added-14`, authored)
+
+- 18:17 **The purpose sentence**
+  - 18:17 the purpose
+  - 18:48 a date she plans by
+
+#### 18:59 The reaction (`added-15`, authored)
+
+- 18:59 **The reaction**
+  - 18:59 the reaction
+  - 19:19 at a party
+  - 19:26 she ate
+  - 19:40 within ten minutes
+
+#### 19:52 A second reaction (`added-16`, authored)
+
+- 19:52 **A second reaction**
+  - 19:52 the second reaction
+  - 20:09 improved rapidly
+  - 20:22 early yesterday
+  - 20:42 settled
+
+#### 20:50 Time from today (`added-17`, authored)
+
+- 20:50 **Time from today**
+  - 20:50 the notes, the letter
+  - 21:18 in words
+  - 21:24 your turn
+  - 21:35 the answer
+
+#### 21:44 What she must avoid (`added-18`, authored)
+
+- 21:44 **What she must avoid**
+  - 21:44 what she avoids
+  - 22:10 must avoid
+  - 22:26 not yet tested
+
+*Rules on the boards*
+
+- 22:26 The question mark: not 'she is allergic to tree nuts'. Nobody knows yet.
+
+#### 22:39 New medicine words (`added-19`, authored)
+
+- 22:39 **New medicine words**
+  - 22:39 the notes, the letter
+  - 23:18 your turn
+  - 23:28 the answer
+
+#### 23:38 Her new medicines (`added-20`, authored)
+
+- 23:38 **Her new medicines**
+  - 23:38 her new medicines
+  - 23:59 has been prescribed
+  - 24:07 which expire
+  - 24:15 for mild reactions
+
+#### 24:25 The action plan (`added-21`, authored)
+
+- 24:25 **The action plan**
+  - 24:25 the action plan
+  - 24:45 your turn
+  - 25:04 after any use
+
+*Rules on the boards*
+
+- 25:04 After any use: even if she gets better. Not 'if she does not improve'.
+
+#### 25:14 The healthcare plan (`added-22`, authored)
+
+- 25:14 **The healthcare plan**
+  - 25:14 the first request
+  - 25:38 grateful
+  - 25:57 enclosed
+  - 26:07 the catering staff
+
+#### 26:14 The staff training (`added-23`, authored)
+
+- 26:14 **The staff training**
+  - 26:14 the second request
+  - 26:31 also
+  - 26:46 who, and by when
+
+#### 26:59 Pens at all times (`added-24`, authored)
+
+- 26:59 **Pens at all times**
+  - 26:59 the third request
+  - 27:18 at all times
+  - 27:31 not locked away
+
+*Rules on the boards*
+
+- 27:31 Including during sport and trips, not locked away: every part stays.
+
+#### 27:39 The close (`added-25`, authored)
+
+- 27:39 **The close**
+  - 27:39 the close
+  - 27:54 sincerely
+  - 28:02 your role
+
+*Rules on the boards*
+
+- 28:06 A line like 'Please do not hesitate to contact me' is optional. It is not part of the word count.
+
+#### 28:26 The whole letter (`added-26`, authored)
+
+- 28:26 **The whole letter**
+  - 28:26 the letter
+  - 30:16 the close
+
+#### 30:25 Check the letter (`added-27`, authored)
+
+- 30:25 **Check the letter**
+  - 30:25 three checks
+  - 30:56 your turn
+  - 31:07 the answer
+
+#### 31:18 Read as Ms Merrywether (`added-28`, authored)
+
+- 31:18 **Read as Ms Merrywether**
+  - 31:18 Read as Ms Merrywether
+  - 31:33 Your turn
+  - 31:45 The answer
+
+#### 31:54 Closing (`added-29`, closing)
+
+- 31:54 **Closing**
+  - 31:56 Recap
+  - 32:20 Practise
+
+*Rules on the boards*
+
+- 32:20 Practise: write this letter again tomorrow, without looking at ours. Then compare.
+
+### Vocabulary
+
+First moment each word is taught. Word-bank items carry their `lx:` ID; their meanings stay in the exercises repository.
+
+- 7:29 auto-injector
+- 8:55 hives
+- 9:12 anaphylaxis
+- 10:15 biphasic reaction
+- 11:39 tree nuts
+- 24:29 allergy action plan
+- 25:43 individual healthcare plan
+
+### Links to other lessons
+
+- 2:36 refers to OET Writing: Reading the Task and the Case Notes (`writing-08-reading-the-task`) (in `added-01_t1.s1.u3`)
+- 14:04 refers to OET Writing: Organising the Letter (`writing-07-organisation`) (in `added-09_t1.s1.u1`)
+- 16:59 refers to OET Writing: The Opening Paragraph (`writing-04-introduction`) (in `added-13_t1.s1.u1`)
+- 19:24 refers to Grammar for OET: Paraphrasing (`grammar-08-paraphrasing`) (in `added-15_t1.s3.u1`)
+- 19:35 refers to Grammar for OET: Punctuation (`grammar-07-punctuation`) (in `added-15_t1.s4.u1`)
+- 26:26 refers to OET Writing: Word Order (`writing-06-word-order`) (in `added-23_t1.s2.u1`)
+
+
+---
+
 # Topic index
 
 Each topic or term, then each lesson that teaches it and the first moment there.
 
+- **3 November**: `nursing-03-isbar-letter` 16:13
+- **4 November**: `nursing-03-isbar-letter` 17:25
+- **5 November**: `nursing-03-isbar-letter` 19:06
 - **a (indefinite article)**: `vocabulary-03-collocations-2` 26:00
 - **A carer's card**: `speaking-05-taking-a-history` 25:52
+- **A different reader**: `nursing-05-discharge-letter` 4:21
 - **a fifty-year-old teacher**: `grammar-08-paraphrasing` 23:06
 - **A first visit**: `speaking-03-starting` 26:56
 - **A follow-up card**: `speaking-02-reading-the-card` 26:57
@@ -16338,30 +18036,32 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **A history card**: `speaking-04-asking-questions` 41:31
 - **A home visit**: `medicine-01-doctors-language` 6:24
 - **A hospital ward**: `medicine-01-doctors-language` 5:25
-- **A last exchange**: `medicine-01-doctors-language` 35:50
+- **A last exchange**: `medicine-01-doctors-language` 35:50; `nursing-01-nurses-language` 35:55
 - **A letter with gaps**: `writing-06-word-order` 21:38
 - **A list of steps**: `speaking-14-ending` 8:18
 - **A lot of people**: `speaking-12-empathy-and-reassurance` 9:39
 - **A model explanation**: `speaking-08-explaining` 34:59
 - **A needle in a haystack**: `reading-02-part-a` 1:48
 - **A new medicine**: `speaking-06-patient-concerns` 8:26
-- **A new reader**: `medicine-04-referral-letter` 3:09
+- **A new reader**: `medicine-04-referral-letter` 3:09; `nursing-04-referral-letter` 3:41
 - **A or an**: `grammar-04-articles` 11:27
 - **A paragraph corrected**: `writing-06-word-order` 13:46
 - **A patient you know**: `speaking-03-starting` 28:47
 - **A pharmacy card**: `speaking-02-reading-the-card` 23:15
-- **A plan by stage**: `medicine-02-whole-role-play` 5:31
+- **A plan by stage**: `medicine-02-whole-role-play` 5:31; `nursing-02-whole-role-play` 5:52
 - **A possible cause**: `medicine-05-discharge-letter` 23:57
 - **A quick review of the method**: `reading-05-part-c-2` 1:23; `listening-05-part-c-2` 1:10
 - **A role-play card**: `speaking-01-the-test` 17:33
 - **A sample letter**: `writing-01-overview` 14:05
+- **A second reaction**: `nursing-05-discharge-letter` 19:52
 - **A sensitive topic**: `speaking-05-taking-a-history` 23:27
-- **A short exchange**: `speaking-06-patient-concerns` 35:17; `speaking-09-giving-advice` 34:56; `speaking-07-persuading` 22:34; `speaking-13-angry-or-upset` 33:41; `speaking-14-ending` 27:56; `medicine-01-doctors-language` 17:05
+- **A short exchange**: `speaking-06-patient-concerns` 35:17; `speaking-09-giving-advice` 34:56; `speaking-07-persuading` 22:34; `speaking-13-angry-or-upset` 33:41; `speaking-14-ending` 27:56; `medicine-01-doctors-language` 17:05; `nursing-01-nurses-language` 27:59
 - **A short role-play**: `speaking-04-asking-questions` 42:52; `speaking-05-taking-a-history` 35:23; `speaking-11-keeping-going` 33:20
 - **A steady speed**: `speaking-11-keeping-going` 30:23
 - **A target score for Part B**: `listening-03-part-b` 11:46
 - **A target score for Part C**: `listening-04-part-c` 9:16
 - **A third exchange**: `medicine-01-doctors-language` 32:48
+- **A time marker first**: `nursing-03-isbar-letter` 22:49
 - **A two-week history of**: `grammar-08-paraphrasing` 41:34
 - **A warm voice**: `speaking-10-sounding-clear` 22:26
 - **A warning first**: `medicine-01-doctors-language` 27:00
@@ -16370,6 +18070,7 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **A worried patient**: `speaking-12-empathy-and-reassurance` 33:42
 - **A wrong number**: `speaking-11-keeping-going` 18:56
 - **a-**: `grammar-03-nominalization` 10:11
+- **A: Assessment**: `nursing-03-isbar-letter` 9:10
 - **Abbreviations by reader**: `medicine-03-notes-readers-medicines` 25:00
 - **Abbreviations in the letter**: `writing-02-assessment-criteria` 25:20
 - **About a colleague**: `speaking-13-angry-or-upset` 17:55
@@ -16379,9 +18080,10 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Acknowledge, then but**: `speaking-07-persuading` 6:31
 - **Active**: `grammar-01-verb-tenses` 86:49
 - **active and passive**: `grammar-01-verb-tenses` 84:58; `grammar-02-verb-use` 36:06
+- **Active or passive**: `nursing-03-isbar-letter` 23:57
 - **Active voice**: `grammar-02-verb-use` 37:10
 - **Active vs passive**: `grammar-01-verb-tenses` 84:58
-- **Address and date**: `medicine-05-discharge-letter` 13:39
+- **Address and date**: `medicine-05-discharge-letter` 13:39; `nursing-05-discharge-letter` 15:13
 - **adjective + noun collocations**: `vocabulary-03-collocations-2` 1:59
 - **Adjective and noun**: `vocabulary-03-collocations-2` 6:54
 - **Adjective and noun collocation**: `vocabulary-03-collocations-2` 2:22
@@ -16401,13 +18103,15 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **An exchange**: `speaking-11-keeping-going` 6:19
 - **An infection, some pain**: `speaking-07-persuading` 26:26
 - **An itchy rash**: `vocabulary-03-collocations-2` 84:20
+- **An open question first**: `nursing-01-nurses-language` 25:03
 - **An option for now**: `speaking-13-angry-or-upset` 10:39
 - **An upset patient**: `speaking-13-angry-or-upset` 20:45
 - **Angry, anxious or upset**: `speaking-13-angry-or-upset` 2:01
-- **Another short exchange**: `speaking-07-persuading` 29:46; `medicine-01-doctors-language` 23:29
+- **Another short exchange**: `speaking-07-persuading` 29:46; `medicine-01-doctors-language` 23:29; `nursing-01-nurses-language` 33:18
 - **Answer the real reason**: `speaking-07-persuading` 10:22
 - **Answer, then check**: `speaking-14-ending` 11:48
 - **Answering a hint**: `speaking-06-patient-concerns` 13:28
+- **Any nursing role**: `nursing-01-nurses-language` 4:51
 - **Any other questions?**: `speaking-14-ending` 10:54
 - **Apostrophe**: `grammar-07-punctuation` 61:03
 - **Apostrophes**: `grammar-07-punctuation` 60:55
@@ -16437,6 +18141,7 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Avoid a series of short sentences**: `vocabulary-01-word-forms` 68:47
 - **Avoid sentences that are too long**: `vocabulary-01-word-forms` 81:44
 - **Avoiding problems**: `speaking-09-giving-advice` 6:13
+- **B: Background**: `nursing-03-isbar-letter` 7:58
 - **Back on track**: `speaking-11-keeping-going` 27:04
 - **Back to the task**: `speaking-12-empathy-and-reassurance` 32:40
 - **Be + -ed adjective**: `grammar-06-clause` 41:38
@@ -16458,21 +18163,22 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **By monitoring your symptoms**: `vocabulary-02-collocations` 36:36
 - **c/o**: `grammar-03-nominalization` 16:53
 - **Capital letters**: `grammar-07-punctuation` 71:57
-- **Card one, whole**: `medicine-02-whole-role-play` 22:30
-- **Card two plan**: `medicine-02-whole-role-play` 36:14
-- **Card two tasks**: `medicine-02-whole-role-play` 34:25
+- **Card one, whole**: `medicine-02-whole-role-play` 22:30; `nursing-02-whole-role-play` 23:11
+- **Card two plan**: `medicine-02-whole-role-play` 36:14; `nursing-02-whole-role-play` 36:59
+- **Card two tasks**: `medicine-02-whole-role-play` 34:25; `nursing-02-whole-role-play` 35:06
 - **Care at home**: `speaking-09-giving-advice` 4:24
 - **Case notes**: `grammar-01-verb-tenses` 115:44
 - **Case notes and the Writing Task**: `writing-01-overview` 13:49
 - **Case notes: error correction**: `grammar-01-verb-tenses` 115:34
 - **Case-note abbreviations**: `grammar-07-punctuation` 88:46
 - **Cause and result**: `speaking-08-explaining` 25:10
-- **Check the length**: `medicine-04-referral-letter` 39:18
-- **Check the letter**: `medicine-05-discharge-letter` 33:15
+- **Check the criteria**: `nursing-03-isbar-letter` 31:34
+- **Check the length**: `medicine-04-referral-letter` 39:18; `nursing-04-referral-letter` 36:19
+- **Check the letter**: `medicine-05-discharge-letter` 33:15; `nursing-05-discharge-letter` 30:25
 - **Check the name**: `speaking-03-starting` 10:30
 - **Check the numbers**: `medicine-05-discharge-letter` 34:06
-- **Check the short forms**: `medicine-04-referral-letter` 41:09
-- **Check the tone**: `medicine-04-referral-letter` 40:15
+- **Check the short forms**: `medicine-04-referral-letter` 41:09; `nursing-04-referral-letter` 38:17
+- **Check the tone**: `medicine-04-referral-letter` 40:15; `nursing-04-referral-letter` 37:18
 - **Check you've understood**: `speaking-06-patient-concerns` 31:44
 - **Checking they understand**: `speaking-04-asking-questions` 5:22
 - **Checking understanding**: `medicine-01-doctors-language` 31:48
@@ -16500,6 +18206,7 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Commas: overview**: `grammar-07-punctuation` 2:32
 - **Common descriptions**: `vocabulary-03-collocations-2` 38:31
 - **Common mistakes**: `grammar-07-punctuation` 43:35
+- **Common nursing topics**: `nursing-01-nurses-language` 1:56
 - **Common worries**: `speaking-06-patient-concerns` 3:57
 - **Common wrong beliefs**: `speaking-07-persuading` 11:18
 - **complex sentence**: `grammar-05-complex-compound` 2:13; `grammar-07-punctuation` 5:45; `grammar-08-paraphrasing` 7:40
@@ -16543,10 +18250,12 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Denominalisation**: `grammar-03-nominalization` 51:44
 - **Dependent clause**: `grammar-05-complex-compound` 4:34; `grammar-07-punctuation` 6:46
 - **Describing the pain**: `medicine-01-doctors-language` 11:25
+- **Details and background**: `nursing-03-isbar-letter` 12:54
 - **Direct or indirect**: `speaking-04-asking-questions` 22:21
 - **dis-**: `vocabulary-01-word-forms` 75:18
+- **Discharge plan**: `nursing-03-isbar-letter` 20:29
 - **do a quick check**: `vocabulary-03-collocations-2` 56:42
-- **Do I know her?**: `medicine-02-whole-role-play` 2:47
+- **Do I know her?**: `medicine-02-whole-role-play` 2:47; `nursing-02-whole-role-play` 2:55
 - **DO tunnel**: `grammar-08-paraphrasing` 48:41
 - **Do, does and did**: `speaking-04-asking-questions` 20:04
 - **Does in a question**: `speaking-05-taking-a-history` 20:25
@@ -16555,18 +18264,22 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Don't repeat yourself**: `speaking-07-persuading` 23:33
 - **Don't scare the patient**: `speaking-07-persuading` 27:18
 - **Dos and don'ts**: `reading-02-part-a` 49:21
+- **Dressings and compression**: `nursing-04-referral-letter` 30:25
 - **Driving and dizziness**: `medicine-02-whole-role-play` 18:51
 - **Due to**: `grammar-05-complex-compound` 11:55; `grammar-07-punctuation` 10:19
 - **Due to, despite, as well as**: `grammar-05-complex-compound` 45:45
 - **e.g**: `grammar-07-punctuation` 80:26
 - **Echoing back**: `speaking-05-taking-a-history` 21:30
+- **Empathy, then reassurance**: `nursing-01-nurses-language` 26:02
 - **Emphasis**: `listening-04-part-c` 8:56
 - **End with a question**: `speaking-13-angry-or-upset` 11:41
+- **Ending warmly**: `nursing-01-nurses-language` 35:12
 - **Every profession advises**: `speaking-09-giving-advice` 3:22
 - **Everyday verbs**: `speaking-08-explaining` 11:49
 - **Exercise regime**: `vocabulary-03-collocations-2` 80:22
 - **Expand**: `grammar-08-paraphrasing` 2:39
 - **Explain a test**: `speaking-08-explaining` 29:04
+- **Explaining a procedure**: `nursing-01-nurses-language` 30:09
 - **Explaining in steps**: `speaking-05-taking-a-history` 32:54
 - **Explore, then explain**: `speaking-06-patient-concerns` 24:34
 - **Expressing reason with 'given'**: `grammar-06-clause` 52:37
@@ -16589,6 +18302,7 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Follow-up role-play**: `speaking-02-reading-the-card` 28:30
 - **For and since**: `grammar-01-verb-tenses` 39:33
 - **Formal time-related expressions**: `grammar-03-nominalization` 40:58
+- **Four kinds of talk**: `nursing-01-nurses-language` 10:11
 - **Four steps**: `speaking-13-angry-or-upset` 7:13
 - **Four steps towards success**: `reading-01-overview` 15:14
 - **Frames to start with**: `speaking-04-asking-questions` 24:33
@@ -16622,8 +18336,9 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Good or not?**: `speaking-04-asking-questions` 40:31
 - **Grade B in OET Writing**: `writing-02-assessment-criteria` 5:22
 - **Greet by the setting**: `medicine-01-doctors-language` 8:15
-- **Greeting and Re line**: `writing-03-letter-structure` 15:15; `writing-04-introduction` 3:42; `medicine-05-discharge-letter` 14:29
+- **Greeting and Re line**: `writing-03-letter-structure` 15:15; `writing-04-introduction` 3:42; `medicine-05-discharge-letter` 14:29; `nursing-05-discharge-letter` 15:55
 - **Greetings**: `speaking-03-starting` 4:56
+- **Greetings and endings**: `nursing-03-isbar-letter` 29:05
 - **Guess, don't tell**: `speaking-12-empathy-and-reassurance` 8:12
 - **Had smoked**: `grammar-01-verb-tenses` 53:52
 - **Has been scheduled**: `grammar-01-verb-tenses` 97:28
@@ -16634,17 +18349,21 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **hedging**: `reading-04-part-c` 12:37
 - **Hedging word**: `reading-04-part-c` 14:44
 - **Helping verb**: `grammar-01-verb-tenses` 3:47; `writing-06-word-order` 9:11
+- **Her background**: `nursing-04-referral-letter` 4:38; `nursing-05-discharge-letter` 5:19
 - **Her discharge advice**: `medicine-05-discharge-letter` 25:50
-- **Her feelings**: `medicine-02-whole-role-play` 3:40
+- **Her feelings**: `medicine-02-whole-role-play` 3:40; `nursing-02-whole-role-play` 3:50
+- **Her frustration**: `nursing-02-whole-role-play` 15:07
 - **Her history**: `medicine-05-discharge-letter` 4:51
-- **Her medicines**: `medicine-05-discharge-letter` 6:29
+- **Her medicines**: `medicine-05-discharge-letter` 6:29; `nursing-05-discharge-letter` 7:11
+- **Her new medicines**: `nursing-05-discharge-letter` 23:38
 - **Her wish, no decision**: `medicine-05-discharge-letter` 26:50
-- **Her work**: `medicine-02-whole-role-play` 8:39
+- **Her work**: `medicine-02-whole-role-play` 8:39; `nursing-02-whole-role-play` 8:48
 - **Her worry**: `medicine-02-whole-role-play` 15:13
 - **Hints in long answers**: `speaking-06-patient-concerns` 12:27
 - **His background**: `medicine-04-referral-letter` 4:06
 - **His history**: `medicine-04-referral-letter` 25:39
-- **History and medicines**: `medicine-04-referral-letter` 5:11
+- **History and medicines**: `medicine-04-referral-letter` 5:11; `nursing-03-isbar-letter` 14:20; `nursing-04-referral-letter` 5:55
+- **Honest reassurance only**: `nursing-01-nurses-language` 27:10
 - **Honest, but kind**: `medicine-01-doctors-language` 27:56
 - **How adjective + noun collocations are formed**: `vocabulary-03-collocations-2` 6:49
 - **How bad it is**: `speaking-04-asking-questions` 31:23; `speaking-05-taking-a-history` 10:52
@@ -16678,6 +18397,7 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **I do appreciate**: `speaking-13-angry-or-upset` 14:56
 - **I mean, let me**: `speaking-11-keeping-going` 21:08
 - **i.e**: `grammar-07-punctuation` 80:40
+- **I: Identify**: `nursing-03-isbar-letter` 6:10
 - **ICU**: `vocabulary-03-collocations-2` 10:53
 - **I'd like to**: `speaking-11-keeping-going` 25:01
 - **If it gets worse**: `speaking-14-ending` 15:21
@@ -16716,6 +18436,11 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Leave time for it**: `speaking-14-ending` 3:19
 - **Let them finish**: `speaking-13-angry-or-upset` 4:01
 - **Letter phrases**: `medicine-03-notes-readers-medicines` 35:09
+- **Letters nurses write**: `nursing-03-isbar-letter` 2:08
+- **Lines for asking**: `nursing-01-nurses-language` 18:35
+- **Lines for explaining**: `nursing-01-nurses-language` 11:20
+- **Lines for persuading**: `nursing-01-nurses-language` 16:01
+- **Lines for reassuring**: `nursing-01-nurses-language` 13:43
 - **Lines in chunks**: `speaking-10-sounding-clear` 4:57
 - **Link to their worry**: `speaking-09-giving-advice` 23:23
 - **Linking back**: `speaking-11-keeping-going` 26:11
@@ -16755,10 +18480,12 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Name it gently**: `speaking-12-empathy-and-reassurance` 3:39
 - **Name it, then explain**: `speaking-08-explaining` 7:53
 - **Names and titles**: `speaking-03-starting` 11:52
+- **Names as given**: `nursing-01-nurses-language` 9:16
 - **neither of which**: `vocabulary-01-word-forms` 64:36
 - **Neutral and strong**: `speaking-09-giving-advice` 11:04
 - **Never pretend**: `speaking-11-keeping-going` 15:39
-- **Next steps**: `medicine-02-whole-role-play` 20:32
+- **New medicine words**: `nursing-05-discharge-letter` 22:39
+- **Next steps**: `medicine-02-whole-role-play` 20:32; `nursing-01-nurses-language` 34:17
 - **No false promises**: `speaking-12-empathy-and-reassurance` 20:11
 - **No judging**: `medicine-01-doctors-language` 20:20
 - **No leading questions**: `speaking-04-asking-questions` 37:52
@@ -16778,28 +18505,34 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Offer what you can**: `speaking-13-angry-or-upset` 26:03
 - **Offering a first step**: `speaking-07-persuading` 19:33
 - **Omit**: `grammar-08-paraphrasing` 6:18
+- **On the ward**: `nursing-05-discharge-letter` 9:53
 - **On, in or at**: `speaking-03-starting` 8:46
 - **One at a time**: `speaking-04-asking-questions` 39:21
 - **One frame, new advice**: `speaking-09-giving-advice` 32:48
+- **One idea per sentence**: `nursing-03-isbar-letter` 24:50
 - **One idea, one sentence**: `speaking-08-explaining` 24:00
 - **One kind line**: `speaking-12-empathy-and-reassurance` 31:11
 - **one of which**: `vocabulary-01-word-forms` 67:49
+- **One reason, an offer**: `nursing-01-nurses-language` 32:26
 - **One test for every profession**: `writing-01-overview` 1:31
-- **One theme a paragraph**: `medicine-04-referral-letter` 10:54
+- **One theme a paragraph**: `medicine-04-referral-letter` 10:54; `nursing-04-referral-letter` 14:24
 - **One-line closes**: `speaking-14-ending` 26:08
 - **Ongoing care**: `medicine-03-notes-readers-medicines` 17:45
 - **Open by the setting**: `medicine-01-doctors-language` 9:25
 - **Open invitations**: `speaking-06-patient-concerns` 15:39
 - **Open questions**: `speaking-04-asking-questions` 10:15
+- **Opening for the setting**: `nursing-01-nurses-language` 20:48
 - **Opening frames**: `writing-04-introduction` 27:23
 - **Opening questions**: `speaking-03-starting` 21:00
 - **Opening the door**: `speaking-06-patient-concerns` 14:23
+- **Opening with a relative**: `nursing-01-nurses-language` 8:23
 - **Openings by profession**: `speaking-03-starting` 27:54
 - **opinion signals**: `reading-04-part-c` 12:37
 - **Order**: `vocabulary-02-collocations` 63:07
 - **Ordering the paragraphs**: `writing-07-organisation` 13:40
 - **Organisation and Layout**: `writing-02-assessment-criteria` 25:49; `writing-07-organisation` 1:26
 - **Other symptoms**: `speaking-05-taking-a-history` 16:01
+- **Pain relief so far**: `nursing-02-whole-role-play` 11:08
 - **Paraphrase bridge**: `reading-05-part-c-2` 2:14
 - **paraphrasing**: `grammar-08-paraphrasing` 1:45
 - **Paraphrasing in eight steps**: `grammar-08-paraphrasing` 1:45
@@ -16818,9 +18551,12 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Past perfect**: `grammar-01-verb-tenses` 24:33
 - **past simple**: `grammar-01-verb-tenses` 20:29
 - **Patient friendly language**: `grammar-08-paraphrasing` 55:22
+- **Patient, parent, carer**: `nursing-01-nurses-language` 5:50
 - **Patients' answers**: `speaking-03-starting` 19:33
 - **Patients who say no**: `speaking-07-persuading` 2:10
 - **Pause after a chunk**: `speaking-11-keeping-going` 2:42
+- **Pens at all times**: `nursing-05-discharge-letter` 26:59
+- **People and medicines**: `nursing-03-isbar-letter` 32:52
 - **People and the card**: `speaking-01-the-test` 3:30
 - **Perfect**: `grammar-01-verb-tenses` 3:05
 - **Perfect continuous**: `grammar-01-verb-tenses` 3:24
@@ -16848,6 +18584,7 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **present perfect continuous**: `vocabulary-03-collocations-2` 23:40
 - **present perfect passive**: `grammar-02-verb-use` 61:42; `grammar-08-paraphrasing` 57:02
 - **present simple**: `grammar-01-verb-tenses` 20:29
+- **Pressing on it**: `nursing-02-whole-role-play` 16:37
 - **Prior to onset**: `grammar-08-paraphrasing` 44:18
 - **prn and tds**: `grammar-08-paraphrasing` 58:42
 - **Provide**: `vocabulary-02-collocations` 25:33
@@ -16862,9 +18599,11 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Questions that fall**: `speaking-10-sounding-clear` 20:02
 - **Questions when you explain**: `speaking-04-asking-questions` 36:48
 - **Questions without blame**: `speaking-13-angry-or-upset` 30:29
+- **R: Request**: `nursing-03-isbar-letter` 10:03
+- **Read as Ms Merrywether**: `nursing-05-discharge-letter` 31:18
 - **Read as the GP**: `medicine-05-discharge-letter` 34:56
 - **Read before you write**: `medicine-03-notes-readers-medicines` 2:06
-- **Reading card two**: `medicine-02-whole-role-play` 33:36
+- **Reading card two**: `medicine-02-whole-role-play` 33:36; `nursing-02-whole-role-play` 34:17
 - **Reading Part B: strategies**: `reading-03-part-b` 7:47
 - **Reading Part C: the meaning behind the words**: `reading-04-part-c` 1:40
 - **Reading skills**: `reading-01-overview` 8:44
@@ -16876,6 +18615,7 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Reassure with facts**: `speaking-12-empathy-and-reassurance` 21:39
 - **Reassuring honestly**: `medicine-01-doctors-language` 30:54
 - **Recent visits and the plan**: `writing-08-reading-the-task` 12:41
+- **Recovery**: `nursing-02-whole-role-play` 21:15
 - **Reduced relative clause**: `grammar-06-clause` 19:08
 - **Reduced relative clauses**: `grammar-06-clause` 19:08
 - **Referring a patient**: `medicine-01-doctors-language` 13:57
@@ -16889,6 +18629,7 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Relieve or relief**: `speaking-05-taking-a-history` 18:40
 - **Requests you can't meet**: `speaking-13-angry-or-upset` 22:49
 - **Response B in steps**: `speaking-12-empathy-and-reassurance` 16:43
+- **Results and healing**: `nursing-04-referral-letter` 26:53
 - **Results and progress**: `medicine-05-discharge-letter` 20:20
 - **Results and treatment**: `medicine-05-discharge-letter` 9:20
 - **ROM**: `grammar-01-verb-tenses` 128:21
@@ -16897,6 +18638,7 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Rules in plain words**: `speaking-13-angry-or-upset` 28:14
 - **Run-on sentence**: `grammar-07-punctuation` 50:39
 - **S at the start**: `speaking-10-sounding-clear` 24:44
+- **S: Situation**: `nursing-03-isbar-letter` 7:13
 - **Safety nets by profession**: `speaking-14-ending` 16:11
 - **Said or hinted**: `speaking-06-patient-concerns` 10:16
 - **Same advice, new words**: `speaking-09-giving-advice` 30:28
@@ -16921,6 +18663,7 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Should be monitored**: `vocabulary-02-collocations` 33:33
 - **Showing empathy**: `medicine-01-doctors-language` 29:46
 - **Showing you understand**: `speaking-05-taking-a-history` 30:08
+- **Sign with your role**: `nursing-03-isbar-letter` 30:52
 - **Signal word**: `grammar-01-verb-tenses` 77:02
 - **Signal words**: `writing-05-information-flow` 2:03; `writing-06-word-order` 19:17
 - **Signal words and verb tenses**: `grammar-01-verb-tenses` 77:02
@@ -16930,9 +18673,11 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Signposting the next task**: `speaking-11-keeping-going` 22:03
 - **signposts**: `listening-04-part-c` 6:39; `listening-05-part-c-2` 2:40
 - **Signposts and tempting options**: `listening-04-part-c` 6:39
+- **Signs and care words**: `nursing-03-isbar-letter` 33:57
 - **Six questions**: `medicine-03-notes-readers-medicines` 14:48
 - **Skim**: `reading-02-part-a` 17:42
 - **Skimming**: `reading-02-part-a` 12:17
+- **Skin and dressing**: `nursing-04-referral-letter` 28:46
 - **Small swaps**: `speaking-07-persuading` 21:41
 - **so ... that**: `vocabulary-03-collocations-2` 33:36
 - **So far**: `grammar-01-verb-tenses` 82:21
@@ -16940,6 +18685,7 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Someone else's worry**: `speaking-06-patient-concerns` 9:19
 - **Something manageable**: `speaking-07-persuading` 18:33
 - **Sorry, not blame**: `speaking-13-angry-or-upset` 16:04
+- **Sorted into ISBAR**: `nursing-03-isbar-letter` 21:31
 - **Sounds at the end**: `speaking-10-sounding-clear` 28:43
 - **Speaking in chunks**: `speaking-10-sounding-clear` 3:00
 - **Specific noun**: `grammar-04-articles` 34:25
@@ -16947,13 +18693,14 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Spot the correct sentence**: `grammar-04-articles` 49:25
 - **Spot the errors**: `writing-04-introduction` 14:05
 - **Start small**: `speaking-09-giving-advice` 26:14
-- **Start the talk**: `medicine-02-whole-role-play` 6:32
+- **Start the talk**: `medicine-02-whole-role-play` 6:32; `nursing-02-whole-role-play` 6:56
 - **Starting a role-play**: `speaking-01-the-test` 16:01
 - **Stat dose**: `grammar-04-articles` 65:28
 - **stative verb**: `grammar-01-verb-tenses` 74:11
 - **Stay calm**: `speaking-13-angry-or-upset` 3:09
 - **Step by step**: `medicine-01-doctors-language` 28:53
 - **Steps towards successful writing**: `writing-01-overview` 3:00
+- **Steroids and oedema**: `nursing-04-referral-letter` 24:36
 - **Strategies for Part A**: `listening-02-part-a` 2:25
 - **Subject**: `grammar-01-verb-tenses` 86:39; `grammar-02-verb-use` 43:27; `grammar-08-paraphrasing` 11:00
 - **Subject and verb**: `grammar-01-verb-tenses` 5:15
@@ -16970,8 +18717,9 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **symptomatic**: `grammar-03-nominalization` 9:53
 - **Synonyms**: `grammar-08-paraphrasing` 46:20
 - **Target score**: `reading-02-part-a` 53:08; `reading-03-part-b` 55:50; `reading-04-part-c` 3:50
-- **Task and reader**: `medicine-05-discharge-letter` 2:03
+- **Task and reader**: `medicine-05-discharge-letter` 2:03; `nursing-03-isbar-letter` 11:16; `nursing-05-discharge-letter` 2:02
 - **Task verbs**: `speaking-02-reading-the-card` 14:00
+- **Task verbs, then time**: `nursing-01-nurses-language` 22:52
 - **Tasks into sentences**: `speaking-02-reading-the-card` 21:27
 - **Telling the truth**: `speaking-05-taking-a-history` 34:17
 - **Tempting wrong options**: `listening-03-part-b` 9:21
@@ -16982,34 +18730,44 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Tests and findings**: `medicine-03-notes-readers-medicines` 26:32
 - **The -ing form**: `grammar-01-verb-tenses` 8:21
 - **The -ing form (present participle)**: `grammar-06-clause` 22:31
+- **The action plan**: `nursing-05-discharge-letter` 24:25
 - **The address**: `writing-03-letter-structure` 13:04
+- **The background**: `nursing-01-nurses-language` 21:59
+- **The birth**: `nursing-03-isbar-letter` 15:12
 - **The body**: `writing-03-letter-structure` 18:35
 - **The brackets**: `speaking-02-reading-the-card` 18:24; `speaking-05-taking-a-history` 27:39
 - **The cardiology request**: `medicine-05-discharge-letter` 28:20
 - **The case notes**: `writing-01-overview` 9:47
-- **The close**: `medicine-05-discharge-letter` 30:15
+- **The close**: `medicine-05-discharge-letter` 30:15; `nursing-05-discharge-letter` 27:39
 - **The closing sentence**: `writing-07-organisation` 26:09
 - **The date**: `writing-03-letter-structure` 10:22
 - **The date at the top of the letter**: `writing-03-letter-structure` 12:55
+- **The discharge plan**: `nursing-05-discharge-letter` 13:00
 - **The ECG result**: `medicine-05-discharge-letter` 18:21
 - **The end in order**: `speaking-14-ending` 26:51
 - **The first answer**: `speaking-03-starting` 23:42
-- **The first card**: `medicine-02-whole-role-play` 1:49
-- **The first sentence**: `medicine-04-referral-letter` 14:22
+- **The first card**: `medicine-02-whole-role-play` 1:49; `nursing-02-whole-role-play` 1:55
+- **The first days**: `nursing-02-whole-role-play` 17:34
+- **The first sentence**: `medicine-04-referral-letter` 14:22; `nursing-04-referral-letter` 18:00
+- **The first visits**: `nursing-04-referral-letter` 7:11
 - **The five minutes**: `writing-08-reading-the-task` 1:19; `speaking-11-keeping-going` 28:30; `speaking-14-ending` 28:56
 - **The five stages**: `speaking-01-the-test` 13:46
-- **The five tasks**: `medicine-02-whole-role-play` 4:42
+- **The five tasks**: `medicine-02-whole-role-play` 4:42; `nursing-02-whole-role-play` 5:01
 - **The flow of a whole letter**: `writing-05-information-flow` 35:01
+- **The healthcare plan**: `nursing-05-discharge-letter` 25:14
+- **The injury**: `nursing-04-referral-letter` 19:26
 - **The ISBAR approach**: `writing-07-organisation` 4:07
 - **The key word**: `speaking-10-sounding-clear` 14:29
 - **The language criteria**: `speaking-01-the-test` 6:41
 - **The last stage**: `speaking-14-ending` 2:01
+- **The letter's top**: `nursing-03-isbar-letter` 28:09
 - **The Listening test**: `listening-01-overview` 1:12
 - **The opening paragraph**: `writing-04-introduction` 1:56
-- **The opening sentence**: `medicine-05-discharge-letter` 15:32
+- **The opening sentence**: `medicine-05-discharge-letter` 15:32; `nursing-05-discharge-letter` 16:59
 - **The other day**: `grammar-01-verb-tenses` 81:15
 - **The P sound**: `speaking-10-sounding-clear` 26:03
-- **The paragraph plan**: `medicine-05-discharge-letter` 12:20
+- **The paper, in brief**: `nursing-03-isbar-letter` 4:07
+- **The paragraph plan**: `medicine-05-discharge-letter` 12:20; `nursing-05-discharge-letter` 14:04
 - **The Part A format**: `listening-02-part-a` 1:11
 - **The Part B format**: `listening-03-part-b` 1:25
 - **The Part C format**: `listening-04-part-c` 1:27
@@ -17019,17 +18777,19 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **The patient's ideas**: `speaking-04-asking-questions` 35:33
 - **The patient's name**: `speaking-02-reading-the-card` 8:58
 - **The perfect forms**: `grammar-01-verb-tenses` 53:18
-- **The plan**: `medicine-04-referral-letter` 9:50
+- **The plan**: `medicine-04-referral-letter` 9:50; `nursing-04-referral-letter` 13:35
 - **The plan in parts**: `medicine-02-whole-role-play` 12:49
 - **The plan, sorted**: `medicine-05-discharge-letter` 27:34
-- **The purpose sentence**: `medicine-05-discharge-letter` 16:44
+- **The purpose sentence**: `medicine-05-discharge-letter` 16:44; `nursing-05-discharge-letter` 18:17
 - **The QAT method**: `reading-03-part-b` 11:23
 - **The QTA method**: `reading-04-part-c` 19:31
+- **The reaction**: `nursing-05-discharge-letter` 18:59
 - **The Reading test**: `reading-01-overview` 1:29
-- **The request**: `writing-03-letter-structure` 22:56
+- **The request**: `writing-03-letter-structure` 22:56; `nursing-03-isbar-letter` 30:02
 - **The request and closing paragraph**: `writing-07-organisation` 22:16
 - **The request at the end of the letter**: `writing-03-letter-structure` 23:03
 - **The request paragraph**: `writing-05-information-flow` 32:03; `writing-07-organisation` 22:16
+- **The rest of today**: `nursing-04-referral-letter` 11:56
 - **The right frames**: `speaking-09-giving-advice` 15:18
 - **The right question**: `speaking-13-angry-or-upset` 32:40
 - **The right thing**: `speaking-12-empathy-and-reassurance` 22:34
@@ -17038,13 +18798,14 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **The safety net**: `medicine-02-whole-role-play` 21:32
 - **The safety plan**: `medicine-04-referral-letter` 23:25
 - **The scan result**: `medicine-02-whole-role-play` 11:51
-- **The second card**: `medicine-02-whole-role-play` 32:36
+- **The second card**: `medicine-02-whole-role-play` 32:36; `nursing-02-whole-role-play` 33:08
 - **The setting**: `speaking-02-reading-the-card` 5:36
 - **The setting comes first**: `medicine-01-doctors-language` 2:11
 - **The six assessment criteria**: `writing-02-assessment-criteria` 1:27
 - **The six criteria**: `writing-02-assessment-criteria` 1:24
 - **The six questions, then the whole interview**: `listening-05-part-c-2` 4:40
 - **The six questions, then the whole talk**: `listening-04-part-c` 9:36
+- **The staff training**: `nursing-05-discharge-letter` 26:14
 - **The start in order**: `speaking-03-starting` 26:00
 - **The steps, when anxious**: `speaking-13-angry-or-upset` 19:42
 - **The steps, when upset**: `speaking-13-angry-or-upset` 21:44
@@ -17056,14 +18817,17 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **The TSH request**: `medicine-05-discharge-letter` 29:16
 - **The verb and its object; the time first**: `writing-06-word-order` 5:06
 - **The W sound**: `speaking-10-sounding-clear` 27:22
-- **The whole letter**: `medicine-04-referral-letter` 38:11; `medicine-05-discharge-letter` 31:09
+- **The wait, the reason**: `nursing-02-whole-role-play` 7:37
+- **The whole letter**: `medicine-04-referral-letter` 38:11; `medicine-05-discharge-letter` 31:09; `nursing-04-referral-letter` 35:06; `nursing-05-discharge-letter` 28:26
+- **The wound bed**: `nursing-04-referral-letter` 22:12
+- **The wound today**: `nursing-04-referral-letter` 9:42
 - **The Writing paper**: `writing-03-letter-structure` 1:38
-- **The Writing Task**: `medicine-04-referral-letter` 1:41
+- **The Writing Task**: `medicine-04-referral-letter` 1:41; `nursing-04-referral-letter` 1:49
 - **The Writing test**: `writing-01-overview` 5:16
 - **Their side of it**: `speaking-13-angry-or-upset` 31:26
 - **Then signpost, explain**: `speaking-12-empathy-and-reassurance` 17:40
 - **Thinking-time phrases**: `speaking-11-keeping-going` 7:27
-- **This letter's plan**: `medicine-04-referral-letter` 11:33
+- **This letter's plan**: `medicine-04-referral-letter` 11:33; `nursing-04-referral-letter` 15:12
 - **Three at most**: `speaking-08-explaining` 22:51; `speaking-09-giving-advice` 29:39
 - **Three common mistakes**: `speaking-08-explaining` 36:07
 - **Three difficult patients**: `medicine-01-doctors-language` 18:06
@@ -17075,16 +18839,17 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Three ways to start**: `speaking-08-explaining` 16:02
 - **Time**: `listening-04-part-c` 8:41
 - **Time and tense**: `writing-05-information-flow` 18:29
-- **Time from today**: `medicine-05-discharge-letter` 22:58
+- **Time from today**: `medicine-05-discharge-letter` 22:58; `nursing-05-discharge-letter` 20:50
 - **Time management in Part A**: `reading-02-part-a` 7:53
 - **Time marker**: `grammar-01-verb-tenses` 34:33; `grammar-02-verb-use` 4:01
 - **Time markers**: `grammar-01-verb-tenses` 13:29
 - **Time references**: `writing-05-information-flow` 25:58
 - **Times and doses**: `speaking-10-sounding-clear` 15:31
+- **Today, before home**: `nursing-05-discharge-letter` 11:11
 - **Today's plan**: `speaking-03-starting` 17:06
 - **Today's visit**: `medicine-04-referral-letter` 8:25; `medicine-05-discharge-letter` 7:38
 - **Too many linking words**: `writing-05-information-flow` 13:55
-- **Top of the letter**: `medicine-04-referral-letter` 12:09
+- **Top of the letter**: `medicine-04-referral-letter` 12:09; `nursing-04-referral-letter` 15:52
 - **Top tips**: `reading-02-part-a` 17:27
 - **Treat**: `vocabulary-02-collocations` 50:47
 - **Treatment**: `grammar-03-nominalization` 31:09
@@ -17119,8 +18884,10 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Vocabulary warm-up: patient history**: `listening-02-part-a` 8:09
 - **Warning signs**: `speaking-14-ending` 13:31
 - **Water on shifts**: `medicine-02-whole-role-play` 14:11
+- **What a sprain is**: `nursing-02-whole-role-play` 12:30
 - **What do they know?**: `speaking-08-explaining` 14:39
 - **What each part tests**: `listening-01-overview` 7:24
+- **What happened**: `nursing-05-discharge-letter` 8:26
 - **What happened today**: `medicine-05-discharge-letter` 17:24
 - **What happens next**: `speaking-14-ending` 18:49
 - **What helps**: `speaking-05-taking-a-history` 17:29
@@ -17128,8 +18895,9 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **What is a verb + noun collocation?**: `vocabulary-02-collocations` 1:31
 - **What is an adjective + noun collocation?**: `vocabulary-03-collocations-2` 1:59
 - **What is nominalisation?**: `grammar-03-nominalization` 1:57
+- **What ISBAR is**: `nursing-03-isbar-letter` 4:50
 - **What it's like**: `speaking-05-taking-a-history` 9:48
-- **What made it work**: `medicine-02-whole-role-play` 42:20
+- **What made it work**: `medicine-02-whole-role-play` 42:20; `nursing-02-whole-role-play` 43:12
 - **What makes it worse**: `speaking-05-taking-a-history` 14:30
 - **What matters to them**: `speaking-07-persuading` 17:38
 - **What OET looks for**: `speaking-08-explaining` 3:04
@@ -17138,8 +18906,10 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **What Part C tests**: `listening-04-part-c` 3:47
 - **What safety nets are**: `speaking-14-ending` 12:39
 - **What she knows**: `medicine-02-whole-role-play` 10:52
+- **What she must avoid**: `nursing-05-discharge-letter` 21:44
 - **What social history covers**: `medicine-03-notes-readers-medicines` 21:16
 - **What the card asks**: `speaking-08-explaining` 3:45
+- **What the doctor thinks**: `nursing-01-nurses-language` 28:54
 - **What the GP knows**: `medicine-05-discharge-letter` 4:04
 - **What the test wants**: `speaking-10-sounding-clear` 1:54
 - **What they are for**: `speaking-04-asking-questions` 26:49
@@ -17149,17 +18919,21 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **What to read first**: `speaking-02-reading-the-card` 3:26
 - **What was tried**: `medicine-04-referral-letter` 28:12
 - **What you advise on**: `speaking-09-giving-advice` 2:04
+- **What you ask**: `nursing-04-referral-letter` 32:46
 - **What you ask for**: `medicine-04-referral-letter` 35:43
 - **What you hear in Part C**: `listening-04-part-c` 2:29
+- **When a relative insists**: `nursing-01-nurses-language` 31:13
 - **When and how often**: `speaking-09-giving-advice` 5:15
 - **When and where**: `speaking-04-asking-questions` 32:38
 - **When it comes**: `speaking-05-taking-a-history` 13:32
 - **When it happens**: `speaking-14-ending` 21:06
+- **When it is urgent**: `nursing-03-isbar-letter` 26:50
 - **When it started**: `speaking-05-taking-a-history` 7:04
 - **When patients answer**: `speaking-03-starting` 13:08
 - **When time is short**: `speaking-11-keeping-going` 29:31
 - **When time is up**: `speaking-14-ending` 24:30
 - **When to be strong**: `speaking-09-giving-advice` 12:09
+- **When to get help**: `nursing-02-whole-role-play` 22:08
 - **When you don't know**: `speaking-12-empathy-and-reassurance` 25:00
 - **When you go blank**: `speaking-11-keeping-going` 20:03
 - **Where it goes**: `speaking-05-taking-a-history` 12:09
@@ -17174,17 +18948,21 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **While you listen: signal words**: `listening-03-part-b` 6:58; `listening-04-part-c` 8:00
 - **who**: `vocabulary-01-word-forms` 69:54
 - **Who does what**: `speaking-14-ending` 21:48
+- **Who reads them**: `nursing-03-isbar-letter` 3:06
 - **Who speaks, and a target score**: `listening-02-part-a` 15:40
 - **Who you are**: `speaking-02-reading-the-card` 7:24; `speaking-03-starting` 6:06
 - **Who you write to**: `medicine-03-notes-readers-medicines` 6:30
 - **Who, what, where, when, why**: `writing-06-word-order` 1:52
+- **Why ISBAR helps**: `nursing-03-isbar-letter` 10:34
+- **Why no X-ray**: `nursing-02-whole-role-play` 13:47
 - **Why patients say no**: `speaking-07-persuading` 3:16
 - **Why the tablet helps**: `medicine-02-whole-role-play` 16:21
 - **Why they came**: `speaking-03-starting` 15:24
-- **Why this order**: `medicine-05-discharge-letter` 13:00
+- **Why this order**: `medicine-05-discharge-letter` 13:00; `nursing-05-discharge-letter` 14:42
 - **Why we ask questions**: `speaking-04-asking-questions` 1:37
 - **Why you write**: `medicine-03-notes-readers-medicines` 10:31
 - **Why you're frustrated**: `speaking-13-angry-or-upset` 12:50
+- **Why you've come**: `nursing-01-nurses-language` 23:56
 - **Will have smoked**: `grammar-01-verb-tenses` 56:23
 - **Will or should**: `speaking-12-empathy-and-reassurance` 23:43
 - **woke up**: `vocabulary-03-collocations-2` 33:00
@@ -17199,11 +18977,18 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Words and phrases**: `speaking-12-empathy-and-reassurance` 12:35
 - **Words and verbs**: `speaking-11-keeping-going` 10:50
 - **Words by profession**: `speaking-08-explaining` 9:09
-- **Words for card two**: `medicine-02-whole-role-play` 35:11
+- **Words for a sprain**: `nursing-02-whole-role-play` 10:11
+- **Words for card two**: `medicine-02-whole-role-play` 35:11; `nursing-02-whole-role-play` 36:02
 - **Words for care**: `speaking-10-sounding-clear` 6:35
-- **Words for feelings**: `speaking-12-empathy-and-reassurance` 5:31
+- **Words for explaining**: `nursing-01-nurses-language` 12:31
+- **Words for families**: `nursing-01-nurses-language` 7:12
+- **Words for feelings**: `speaking-12-empathy-and-reassurance` 5:31; `nursing-01-nurses-language` 19:42
 - **Words for follow-up**: `speaking-14-ending` 19:41
+- **Words for injuries**: `nursing-01-nurses-language` 3:21
+- **Words for pain relief**: `nursing-02-whole-role-play` 18:52
+- **Words for persuading**: `nursing-01-nurses-language` 17:15
 - **Words for reasons**: `speaking-09-giving-advice` 24:24
+- **Words for reassuring**: `nursing-01-nurses-language` 14:59
 - **Words for saying no**: `speaking-07-persuading` 4:07
 - **Words for side effects**: `medicine-02-whole-role-play` 17:56
 - **Words for symptoms**: `speaking-06-patient-concerns` 26:31
@@ -17217,6 +19002,7 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Words to avoid**: `writing-05-information-flow` 10:13
 - **Words to echo with**: `speaking-05-taking-a-history` 22:42
 - **Words without judging**: `speaking-13-angry-or-upset` 29:22
+- **Work and the ankle**: `nursing-02-whole-role-play` 19:46
 - **Worried or worrying**: `speaking-06-patient-concerns` 22:41
 - **Worries by profession**: `speaking-06-patient-concerns` 5:10
 - **Would you mind?**: `speaking-11-keeping-going` 16:39
@@ -17225,10 +19011,11 @@ Each topic or term, then each lesson that teaches it and the first moment there.
 - **Your role today**: `speaking-03-starting` 14:27
 - **Your role-play: the rest**: `speaking-01-the-test` 20:51
 - **Your role-play: the start**: `speaking-01-the-test` 19:57
+- **Your S paragraph**: `nursing-03-isbar-letter` 25:50
 - **Your three minutes**: `speaking-02-reading-the-card` 1:47
 - **Your turn with B**: `speaking-12-empathy-and-reassurance` 18:55
 - **Your turn: a doctor's notes**: `writing-08-reading-the-task` 21:14
-- **Your turn: card one**: `medicine-02-whole-role-play` 26:32
-- **Your turn: card two**: `medicine-02-whole-role-play` 37:57
+- **Your turn: card one**: `medicine-02-whole-role-play` 26:32; `nursing-02-whole-role-play` 27:12
+- **Your turn: card two**: `medicine-02-whole-role-play` 37:57; `nursing-02-whole-role-play` 38:20
 - **Your voice changes it**: `speaking-09-giving-advice` 13:05
 - **Zero article**: `grammar-04-articles` 49:53
