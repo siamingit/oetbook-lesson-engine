@@ -213,3 +213,24 @@ Medicine profession course enter the public index, so the index gains its sevent
 - The lessons already indexed are unchanged (checked by a diff of the JSON, lesson by lesson).
 - To reverse: remove `medicine` from `COURSES`, the two enumerations and the id pattern, remove the five curated
   entries, set the schema back to 1.3, and rebuild.
+
+## Amendment, 2026-12-02: the Nursing course, OET for Nurses (schema 1.5)
+
+Under the release brief of 2026-12-02 (issue #283, step 3: "Update the course index (`docs/course-index.json`) with a
+new course entry for the five lessons and their `position`"), the five lessons of the Nursing profession course enter
+the public index, so the index gains its eighth course, in the same way as the Medicine course (amendment of
+2026-11-21):
+
+- **Schema 1.5**: `nursing` is added to the course enumerations (`courses[].id`, `lessons[].course`) and to the
+  lesson id pattern; the course's title is "OET for Nurses". The courses' order is Grammar, Vocabulary, Reading,
+  Listening, Writing, Speaking, OET for Doctors, OET for Nurses. Nothing is removed or renamed; a 1.4 reader that
+  ignores the new course reads every other lesson as before.
+- `build_public_course_index.py` lists the course (`COURSES`); nothing else in the builder changes. The course mixes
+  Speaking lessons (nursing-01, nursing-02) and Writing lessons (nursing-03 to nursing-05); the builder indexes each
+  from its own files, as for OET for Doctors.
+- Each lesson has a curated entry with its `session` note and its `position` (1-5, the number in its id), with empty
+  `facts`, `methods`, `continues_in` and `topics`, as for OET for Doctors.
+- The lessons already indexed change only by the new lessons' back-references (checked by a diff of the JSON, lesson
+  by lesson).
+- To reverse: remove `nursing` from `COURSES`, the two enumerations and the id pattern, remove the five curated
+  entries, set the schema back to 1.4, and rebuild.
