@@ -162,6 +162,10 @@
   "nursing-02-whole-role-play": [
    961000,
    961999
+  ],
+  "nursing-05-discharge-letter": [
+   964000,
+   964999
   ]
  },
  "ids": [
@@ -10907,6 +10911,258 @@
    "lesson": "nursing-02-whole-role-play",
    "point": "c2-close",
    "slot": "answer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964000",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "task-asks",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964001",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "reader-needs",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964002",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "bg-dinners",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964003",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "med-cream",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964004",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "adm-sort",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964005",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "adm-sort",
+   "slot": "p-ed",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964006",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "adm-sort",
+   "slot": "p-iv",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964007",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "mum-question",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964008",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "today-sort",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964009",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "today-sort",
+   "slot": "p-blood",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964010",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "today-sort",
+   "slot": "p-exp",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964011",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "gp-line",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964012",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "re-stop",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964013",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "open-first",
+   "slot": "sentence",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964014",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "open-purpose",
+   "slot": "sentence",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964015",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "react-first",
+   "slot": "sentence",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964016",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "second-reaction",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964017",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "second-reaction",
+   "slot": "g-imp",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964018",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "second-reaction",
+   "slot": "g-set",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964019",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "time-today",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964020",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "time-today",
+   "slot": "p-10",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964021",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "time-today",
+   "slot": "p-5",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964022",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "time-today",
+   "slot": "p-aug",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964023",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "avoid-exact",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964024",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "med-words",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964025",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "med-words",
+   "slot": "p-2x",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964026",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "med-words",
+   "slot": "p-max",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964027",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "med-words",
+   "slot": "p-mild",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964028",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "meds-first",
+   "slot": "sentence",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964029",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "plan-999",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964030",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "req-plan",
+   "slot": "sentence",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964031",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "train-order",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964032",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "pens-exact",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964033",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "end-named",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964034",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "check-abbr",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-964035",
+   "lesson": "nursing-05-discharge-letter",
+   "point": "sn-check",
+   "slot": "item",
    "issued": "2026-12-02"
   }
  ]
