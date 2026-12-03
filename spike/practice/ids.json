@@ -170,6 +170,10 @@
   "nursing-04-referral-letter": [
    963000,
    963999
+  ],
+  "nursing-03-isbar-letter": [
+   962000,
+   962999
   ]
  },
  "ids": [
@@ -11412,6 +11416,286 @@
    "lesson": "nursing-04-referral-letter",
    "point": "short-forms",
    "slot": "maybe",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962000",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "who-reads",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962001",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "isbar-what",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962002",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "i-part",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962003",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "b-relevant",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962004",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "assess-diag",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962005",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "req-what",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962006",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "social-sort",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962007",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "social-sort",
+   "slot": "p-abroad",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962008",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "social-sort",
+   "slot": "p-cats",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962009",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "hist-mh",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962010",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "pph-keep",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962011",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "d3-sort",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962012",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "d3-sort",
+   "slot": "p-dizzy",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962013",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "d3-sort",
+   "slot": "p-feed",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962014",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "q-mark",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962015",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "today-s",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962016",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "today-s",
+   "slot": "p-tired",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962017",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "today-s",
+   "slot": "p-exam",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962018",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "plan-r",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962019",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "isbar-sort",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962020",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "isbar-sort",
+   "slot": "p-ex",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962021",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "isbar-sort",
+   "slot": "p-first",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962022",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "isbar-sort",
+   "slot": "p-reoffer",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962023",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "tense-time",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962024",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "tense-time",
+   "slot": "g-hb",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962025",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "tense-time",
+   "slot": "g-iron",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962026",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "passive-pick",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962027",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "also-place",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962028",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "s-para",
+   "slot": "sentence",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962029",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "urgent-first",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962030",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "ms-stop",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962031",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "dear-doctor",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962032",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "req-pick",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962033",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "conc-means",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962034",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "vocab-tds",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962035",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "vocab-tds",
+   "slot": "p-tds",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962036",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "vocab-tds",
+   "slot": "p-bd",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962037",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "vocab-tds",
+   "slot": "p-prn",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962038",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "vocab-recur",
+   "slot": "item",
+   "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-writing-962039",
+   "lesson": "nursing-03-isbar-letter",
+   "point": "sign-role",
+   "slot": "item",
    "issued": "2026-12-02"
   }
  ]
