@@ -36,8 +36,8 @@ shows what we practise, not what OET sets. Factory sets appear only as IDs and c
 (ADR 026); official cards and letters are described in our own words. The official sample is
 small: a difference of one or two is not a trend.
 
-The Project doc `claude/speaking-practice-topics.md` named in the issue was not found on this
-machine, on Drive or among the artifacts; it was not read (see the report on #285).
+The Project doc `speaking-practice-topics.md` named in the issue was not found on this
+machine, in a cloud folder or among the published pages; it was not read (see the report on #285).
 
 Set packages: practice `writing-speaking-v3` = oa-ss-nur-0001…0010 and oa-ws-nur-0001…0010;
 free samples `free-samples-v1` = oa-ss-nur-0011 and oa-ws-nur-0011, `free-samples-v2` =

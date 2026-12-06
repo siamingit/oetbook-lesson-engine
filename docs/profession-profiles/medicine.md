@@ -41,8 +41,8 @@ profile is [nursing.md](nursing.md).
 - Factory sets appear only as IDs and categories (ADR 026).
 - Official cards and letters are described in our own words.
 - The official sample is small. A difference of one or two items is not a trend.
-- Not readable: the Project doc `claude/speaking-practice-topics.md`, named in the issue. It is in
-  no repository, on Drive or among the artifacts on this machine. It was not read; see the report
+- Not readable: the Project doc `speaking-practice-topics.md`, named in the issue. It is in
+  no repository, cloud folder or published page reachable from this machine. It was not read; see the report
   on #285.
 
 The set packages:
