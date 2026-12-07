@@ -2,7 +2,14 @@
 
 A profession profile says what OET asks of one profession (settings, people, role-play families,
 letter types, case notes, language) and how much of it our live course covers. It is the brief
-for that profession's lessons and samples. Built so far: [medicine.md](medicine.md) and
+for that profession's lessons and samples.
+
+**Course shape (owner, 2026-12-07):** every profession course has **5 lessons** (2 Speaking: the
+profession's language and a whole role-play; 3 Writing, including at least one whole letter) and
+the same number of samples as Medicine and Nursing. The lessons **name** every setting, person
+and letter type the profile finds; the samples and the Speaking map give the practice. More
+lessons may come later (perhaps mid-2027), not now. See section 8 of [medicine.md](medicine.md)
+and [nursing.md](nursing.md). Built so far: [medicine.md](medicine.md) and
 [nursing.md](nursing.md) (issue #285). Next: Dentistry, then Pharmacy.
 
 The first half of this file is the empty profile: copy it to `docs/profession-profiles/<profession>.md`
@@ -147,6 +154,12 @@ Status, one of:
 - **practised only**: only in the Speaking map or a sample set;
 - **missing**: in none of these.
 
+## 8. Owner's rulings and what follows
+
+Filled after the owner rules: the rulings with their date; 8.1 the items named in no lesson (for
+the lessons); 8.2 the items in no sample set, split into "in neither a set nor the map" and "in
+the map only" (for the factory and the map).
+
 ---
 
 # How to build a profile (no owner session needed)
@@ -232,7 +245,8 @@ when it is in none.
 Report on the issue, starting with **DONE** or **NOT DONE**: the sources read with counts; the
 gaps, ranked by official frequency; proposals, each with its cost; owner questions, each with a
 recommendation. The courses keep the same number of lessons and samples: a proposal that adds to
-one profession says what the others get.
+one profession says what the others get. Do not propose more than 5 lessons (owner, 2026-12-07);
+propose instead what the lessons should name and which types the samples and the map should cover.
 
 ## Before committing
 

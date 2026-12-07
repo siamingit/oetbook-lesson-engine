@@ -1,7 +1,7 @@
 # Profession profile: Nursing (OET for Nurses)
 
 Status: **Built by the agent on 2026-12-06** from the sources counted below (issue #285). The
-owner has not yet ruled on it. Every line gives a count or a source; "UNKNOWN" means the sources
+owner ruled on it on 2026-12-07; see section 8. Every line gives a count or a source; "UNKNOWN" means the sources
 read do not say (AGENTS.md §5), never a guess. Nothing here changes a live lesson.
 
 The profile serves the two goals the owner set for a profession course (#285, 2026-12-06):
@@ -36,8 +36,9 @@ shows what we practise, not what OET sets. Factory sets appear only as IDs and c
 (ADR 026); official cards and letters are described in our own words. The official sample is
 small: a difference of one or two is not a trend.
 
-The Project doc `speaking-practice-topics.md` named in the issue was not found on this
-machine, in a cloud folder or among the published pages; it was not read (see the report on #285).
+The Project doc `speaking-practice-topics.md` named in the issue was not reachable by the agent.
+The chat read it on 2026-12-07: its Medicine and Nursing topics are the Speaking map v7 and v8
+exercises, already counted in MAP, so it adds no new column.
 
 Set packages: practice `writing-speaking-v3` = oa-ss-nur-0001…0010 and oa-ws-nur-0001…0010;
 free samples `free-samples-v1` = oa-ss-nur-0011 and oa-ws-nur-0011, `free-samples-v2` =
@@ -334,3 +335,33 @@ F free sample (no Nursing mock).
 | Transfer to a care home | 0 | nur03: added-01 | – | ws 0014 (F) | shown only |
 | Advice to a relative or carer | 0 | nur03: added-01, 02 | – | ws 0010 (P) | shown only (not an OET Nursing type, GRD p. 111) |
 | Opening and closing by reader | all 13 | nur03 and nur05 (in full) | – | – | taught |
+
+## 8. Owner's rulings (2026-12-07) and what follows
+
+1. **The course stays at 5 lessons** (2 Speaking, 3 Writing). More lessons may come in about six
+   months, not now, so proposals P1 and P2 of the #285 report are not taken. A profession course
+   does not have to teach every setting, person and letter type in full: the lessons **name** each
+   one, and the **samples** (practice, mock and free sets) and the **Speaking map** give the
+   practice.
+2. **Speaking map:** 2 new exercises per profession for each of carer, adult child, bad news, end
+   of life, mental health and anger (12 for Medicine and 12 for Nursing), requested from
+   oetacademy-exercises.
+3. **oa-ws-nur-0010** (advice to a relative) stays as extra practice. It is swapped for a transfer
+   to a nurse at the next Nursing set build.
+4. Lessons say the two role-play cards are "usually different" (GRD p. 163); they do not say OET
+   must vary them.
+
+### 8.1 Named in no lesson (for a later v2 of the lessons, not now)
+
+Outpatient clinic; mental-health service; rehabilitation unit; care at home, home help and
+rehabilitation (family); mental health (family); end of life; breaking bad news.
+
+### 8.2 In no sample set (for the factory's next Nursing sets and the Speaking map)
+
+- In neither a sample set nor the map: the mental-health service and the rehabilitation unit
+  (settings); breaking bad news; the letters **transfer to a nurse** (4 of the 13 official
+  letters) and referral to allied health.
+- In the map only: anxious about a procedure (0065, 0098, 0099); mental health (0280, 0288, 0293);
+  end of life (0289); carer (21 exercises).
+- No Nursing set is in a mock test. If the factory builds Nursing mocks (`mock-tests-v3`, on hold),
+  a transfer letter to a community or care-home nurse is the strongest candidate.

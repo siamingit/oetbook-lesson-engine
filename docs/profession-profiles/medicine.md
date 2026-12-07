@@ -1,7 +1,7 @@
 # Profession profile: Medicine (OET for Doctors)
 
 Status: **Built by the agent on 2026-12-06** from the sources counted below (issue #285). The
-owner has not yet ruled on it. Every line gives a count or a source. "UNKNOWN" means the sources
+owner ruled on it on 2026-12-07; see section 8. Every line gives a count or a source. "UNKNOWN" means the sources
 read do not say (AGENTS.md §5); it is never a guess. Nothing here changes a live lesson.
 
 The profile serves the two goals the owner set for a profession course (#285, 2026-12-06):
@@ -41,9 +41,9 @@ profile is [nursing.md](nursing.md).
 - Factory sets appear only as IDs and categories (ADR 026).
 - Official cards and letters are described in our own words.
 - The official sample is small. A difference of one or two items is not a trend.
-- Not readable: the Project doc `speaking-practice-topics.md`, named in the issue. It is in
-  no repository, cloud folder or published page reachable from this machine. It was not read; see the report
-  on #285.
+- The Project doc `speaking-practice-topics.md`, named in the issue, was not reachable by the
+  agent. The chat read it on 2026-12-07: its Medicine and Nursing topics are the Speaking map v7
+  and v8 exercises, already counted in MAP, so it adds no new column.
 
 The set packages:
 
@@ -417,3 +417,30 @@ No mistake in these sources is found only in doctors.
 | Update to a GP | 0 | med03: added-07, 11–13, 19 | – | – | shown only |
 | Advice to a relative | 0 | – | – | ws 0010 (P) | practised only (not an OET Medicine type, GRD p. 111) |
 | Opening and closing by reader | all 13 | med04 (taught in full); med05 (signing with your role) | – | – | taught |
+
+## 8. Owner's rulings (2026-12-07) and what follows
+
+1. **The course stays at 5 lessons** (2 Speaking, 3 Writing). More lessons may come in about six
+   months, not now, so proposals P1 and P2 of the #285 report are not taken. A profession course
+   does not have to teach every setting, person and letter type in full: the lessons **name** each
+   one, and the **samples** (practice, mock and free sets) and the **Speaking map** give the
+   practice.
+2. **Speaking map:** 2 new exercises per profession for each of carer, adult child, bad news, end
+   of life, mental health and anger (12 for Medicine and 12 for Nursing), requested from
+   oetacademy-exercises.
+3. **oa-ws-med-0010** (advice to a relative) stays as extra practice. It is swapped for an urgent
+   referral at the next Medicine set build.
+4. Lessons say the two role-play cards are "usually different" (GRD p. 163); they do not say OET
+   must vary them.
+
+### 8.1 Named in no lesson (for a later v2 of the lessons, not now)
+
+Adult child; carer; after an operation; anger or complaint; anxious before a procedure; mental
+health; end of life.
+
+### 8.2 In no sample set (for the factory's next Medicine sets and the Speaking map)
+
+- In neither a sample set nor the map: the community clinic (setting); after an operation; mental
+  health; end of life; the letters discharge to a care home and update to a GP.
+- In the map only: bad news (0239); test results (6 exercises); anxious before a procedure (0096,
+  0097); carer (6 exercises).
