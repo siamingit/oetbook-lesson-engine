@@ -174,6 +174,10 @@
   "nursing-03-isbar-letter": [
    962000,
    962999
+  ],
+  "pharmacy-01-pharmacists-language": [
+   965000,
+   965999
   ]
  },
  "ids": [
@@ -11697,6 +11701,426 @@
    "point": "sign-role",
    "slot": "item",
    "issued": "2026-12-02"
+  },
+  {
+   "id": "oa-speaking-965000",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "match-place",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965001",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "match-place",
+   "slot": "pair-1",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965002",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "match-place",
+   "slot": "pair-2",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965003",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "match-place",
+   "slot": "pair-3",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965004",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "choice-client",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965005",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rsp-daughter",
+   "slot": "answer",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965006",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rep-help",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965007",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "order-other",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965008",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "wb-minor",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965009",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "wb-minor",
+   "slot": "gap1",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965010",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "wb-minor",
+   "slot": "gap2",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965011",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rsp-tried",
+   "slot": "answer",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965012",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rsp-other",
+   "slot": "answer",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965013",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "match-plain",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965014",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "match-plain",
+   "slot": "pair-1",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965015",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "match-plain",
+   "slot": "pair-2",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965016",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "match-plain",
+   "slot": "pair-3",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965017",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "gap-route",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965018",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "gap-route",
+   "slot": "gap1",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965019",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "gap-route",
+   "slot": "gap2",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965020",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "spot-twice",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965021",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "gap-time",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965022",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "gap-time",
+   "slot": "gap1",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965023",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "gap-time",
+   "slot": "gap2",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965024",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rsp-side",
+   "slot": "answer",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965025",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "wb-side",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965026",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "wb-side",
+   "slot": "gap1",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965027",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "wb-side",
+   "slot": "gap2",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965028",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "order-no",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965029",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rep-cando",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965030",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "gap-supply",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965031",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "gap-supply",
+   "slot": "gap1",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965032",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "gap-supply",
+   "slot": "gap2",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965033",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "choice-insist",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965034",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rsp-cant",
+   "slot": "answer",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965035",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rsp-offer",
+   "slot": "answer",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965036",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "order-drink",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965037",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "match-child",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965038",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "match-child",
+   "slot": "pair-1",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965039",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "match-child",
+   "slot": "pair-2",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965040",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "type-honest",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965041",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rsp-worry",
+   "slot": "answer",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965042",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rsp-when",
+   "slot": "answer",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965043",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "choice-doctor",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965044",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rep-check",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965045",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "wb-persuade",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965046",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "wb-persuade",
+   "slot": "gap1",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965047",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "wb-persuade",
+   "slot": "gap2",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965048",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rsp-cough",
+   "slot": "answer",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965049",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rsp-busy",
+   "slot": "answer",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965050",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rsp-stop",
+   "slot": "answer",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965051",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "choice-angry",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965052",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "match-complaint",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965053",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "match-complaint",
+   "slot": "pair-1",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965054",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "match-complaint",
+   "slot": "pair-2",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965055",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "choice-talk",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965056",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "spot-check",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965057",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rep-end",
+   "slot": "item",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965058",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rsp-check",
+   "slot": "answer",
+   "issued": "2027-01-01"
+  },
+  {
+   "id": "oa-speaking-965059",
+   "lesson": "pharmacy-01-pharmacists-language",
+   "point": "rsp-bye",
+   "slot": "answer",
+   "issued": "2027-01-01"
   }
  ]
 }
